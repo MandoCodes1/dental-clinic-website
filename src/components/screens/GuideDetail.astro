@@ -19,7 +19,13 @@ const def = GUIDES.find((g) => g.id === guide)!;
 const others = GUIDES.filter((g) => g.id !== guide);
 ---
 
-<BaseLayout lang={lang} page={def.route} title={c.meta.title} description={c.meta.description}>
+<BaseLayout
+  lang={lang}
+  page={def.route}
+  title={c.meta.title}
+  description={c.meta.description}
+  article={{ headline: c.title, published: def.published, updated: def.updated }}
+>
   <PageHeader title={c.title} lead={c.lead} />
 
   <section class="section bg-white">

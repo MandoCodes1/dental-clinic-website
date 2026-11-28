@@ -73,12 +73,32 @@ export const PRICES = {
 export type PriceId = keyof typeof PRICES;
 
 // Evergreen guide pages: long-form answers to the questions people actually
-// search for, deliberately undated so they never read as a stale blog.
+// search for, deliberately undated on the page so they never read as a stale
+// blog. The dates only feed the Article structured data, so search engines can
+// tell the copy is maintained; bump `updated` whenever a guide's text, or a PRICES figure it quotes, changes.
 export const GUIDES = [
-  { id: 'implantCost', route: 'guideImplantCost', icon: 'tabler:receipt-euro' },
-  { id: 'englishDentist', route: 'guideEnglishDentist', icon: 'tabler:language' },
-  { id: 'chooseDentist', route: 'guideChooseDentist', icon: 'tabler:list-check' },
-] as const satisfies readonly { id: string; route: RouteKey; icon: string }[];
+  {
+    id: 'implantCost',
+    route: 'guideImplantCost',
+    icon: 'tabler:receipt-euro',
+    published: '2026-08-16',
+    updated: '2026-08-23',
+  },
+  {
+    id: 'englishDentist',
+    route: 'guideEnglishDentist',
+    icon: 'tabler:language',
+    published: '2026-08-16',
+    updated: '2026-08-23',
+  },
+  {
+    id: 'chooseDentist',
+    route: 'guideChooseDentist',
+    icon: 'tabler:list-check',
+    published: '2026-08-16',
+    updated: '2026-08-23',
+  },
+] as const satisfies readonly { id: string; route: RouteKey; icon: string; published: string; updated: string }[];
 
 export type GuideId = (typeof GUIDES)[number]['id'];
 
