@@ -199,6 +199,8 @@ export interface SiteCopy {
     lead: string;
     educationTitle: string;
     education: TimelineItem[];
+    trainingTitle: string;
+    training: TimelineItem[];
     experienceTitle: string;
     experience: ExperienceItem[];
     credsTitle: string;
@@ -1237,6 +1239,18 @@ const es: SiteCopy = {
       { title: 'Licenciatura en Odontología', org: 'UNIBE, Santo Domingo', date: '1989 - 1991' },
       { title: 'Licenciatura en Medicina y Cirugía', org: 'Universidad de Málaga', date: '1982 - 1989' },
     ],
+    trainingTitle: 'Formación continuada reciente',
+    training: [
+      { title: 'Alpha-Bio Tec Global Congress', org: 'Roma, Italia', date: '2026' },
+      { title: 'Cirugía avanzada e implantes (40 horas)', org: 'FACOP, Bauru, Brasil', date: '2024' },
+      { title: 'Cirugía avanzada', org: 'Dr. Javier Mayor, Madrid', date: '2024' },
+      {
+        title: 'Indicación e interpretación del CBCT dental, niveles 1 y 2',
+        org: 'Cavendish Imaging, Londres',
+        date: '2024',
+      },
+      { title: 'Ortodoncia con alineadores, nivel II', org: 'Ordoline, Vilna, Lituania', date: '2023' },
+    ],
     experienceTitle: 'Experiencia',
     experience: [
       {
@@ -1244,7 +1258,7 @@ const es: SiteCopy = {
         org: 'Dental Art Implant Clinics, Londres',
         period: '2022 - actualidad',
         bullets: [
-          'Tratamientos complejos de implantes y rehabilitaciones completas con flujo de trabajo digital (CBCT y escáner intraoral).',
+          'Tratamientos complejos de implantes y rehabilitaciones completas con flujo de trabajo digital (CBCT y escáneres intraorales 3Shape y Medit).',
           'Galardonada Dentista del Año 2024 por los resultados y la satisfacción de los pacientes.',
         ],
       },
@@ -1605,7 +1619,7 @@ const en: SiteCopy = {
     },
     about: {
       title: 'About - Dr Eugenia Vila',
-      description: `Meet Dr Eugenia Vila: a medical doctor and dentist, with master’s degrees in Implantology and Aesthetics, ${CLINIC.years} years of experience and Dentist of the Year 2024.`,
+      description: `Dr Eugenia Vila, English-speaking dentist and doctor in Málaga: UK GDC registered, master’s in Implantology, ${CLINIC.years} years of experience, Dentist of the Year 2024.`,
     },
     treatments: {
       title: 'Treatments & prices - Dr Eugenia Vila',
@@ -1620,7 +1634,7 @@ const en: SiteCopy = {
     reviews: {
       title: 'Reviews - Dr Eugenia Vila',
       description:
-        'A 5.0 average rating on Google and Trustpilot: real reviews from Dr Eugenia Vila’s patients in Málaga and London.',
+        'A 5.0 average rating on Google and Trustpilot: real reviews, most of them in English, from Dr Eugenia Vila’s patients in London and Málaga.',
     },
     contact: {
       title: 'Contact - Dr Eugenia Vila',
@@ -1635,7 +1649,7 @@ const en: SiteCopy = {
     faq: {
       title: 'FAQ - Dr Eugenia Vila',
       description:
-        'Clear answers about dental implants in El Palo, Málaga: prices and what they include, materials, guarantees, your first visit and how to book.',
+        'Answers in English about dental care in El Palo, Málaga: implant prices, extractions, aligners, guarantees, your first visit and booking.',
     },
     guides: {
       title: 'Dental guides - Dr Eugenia Vila',
@@ -1803,6 +1817,11 @@ const en: SiteCopy = {
             description:
               'A graft or a sinus lift prepares the area when there is not enough bone. Only if your case needs it.',
           },
+          {
+            title: 'You split your time between the UK and Spain',
+            description:
+              'I also place implants in London with the same systems and protocols. I plan the surgery and the crown around your dates in Málaga and explain every step in English.',
+          },
         ],
       },
       process: {
@@ -1879,8 +1898,8 @@ const en: SiteCopy = {
           'Extractions and surgery with careful, minimally invasive technique, for a quick and comfortable recovery.',
       },
       meta: {
-        title: 'Oral surgery in Málaga - Dr Eugenia Vila',
-        description: `Simple and complex extractions, grafts and minimally invasive surgery in El Palo, Málaga. ${CLINIC.years} years of surgical experience.`,
+        title: 'Wisdom tooth removal & extractions in Málaga - Dr Eugenia Vila',
+        description: `Wisdom tooth removal, including impacted teeth, and extractions in El Palo, Málaga, explained in English. Extractions from ${formatPrice(PRICES.extraction, 'en')}, fixed written quote.`,
       },
       title: 'Oral surgery',
       lead: 'Been told a tooth has to come out, and dreading it? That is normal. With a careful technique it is far easier than you imagine.',
@@ -2275,6 +2294,11 @@ const en: SiteCopy = {
             description:
               'If wear has shortened your teeth, a full rehabilitation gives them back their height, their function and their appearance.',
           },
+          {
+            title: 'A crown made in the UK',
+            description:
+              'If a crown from a UK dentist has come loose or needs replacing, bring any X-rays or notes you have. I work with the same materials and laboratories in London and Málaga, and I explain the options in English.',
+          },
         ],
       },
       process: {
@@ -2523,7 +2547,7 @@ const en: SiteCopy = {
   about: {
     eyebrow: 'About',
     title: 'Dr Eugenia Vila',
-    lead: `I’m Eugenia Vila, a medical doctor and dentist, and I’ve spent ${CLINIC.years} years caring for the oral health of families in Málaga. I trained in Implantology (UIC Barcelona) and Aesthetics (University of Córdoba), and I take every case personally and without rushing, always putting the patient first.`,
+    lead: `I’m Eugenia Vila, a medical doctor and dentist, and I’ve spent ${CLINIC.years} years caring for the oral health of families in Málaga. I trained in Implantology (UIC Barcelona) and Aesthetics (University of Córdoba), and I take every case personally and without rushing, always putting the patient first. I also work as an implantologist in London and am registered with the UK General Dental Council. English-speaking patients in Málaga see me directly, in English.`,
     educationTitle: 'Education',
     education: [
       { title: 'Master’s in Aesthetic Medicine', org: 'University of Córdoba', date: '2008 - 2009' },
@@ -2540,6 +2564,18 @@ const en: SiteCopy = {
       { title: 'Degree in Dentistry', org: 'UNIBE, Santo Domingo', date: '1989 - 1991' },
       { title: 'Degree in Medicine and Surgery (MBBS)', org: 'University of Málaga', date: '1982 - 1989' },
     ],
+    trainingTitle: 'Recent further training',
+    training: [
+      { title: 'Alpha-Bio Tec Global Congress', org: 'Rome, Italy', date: '2026' },
+      { title: 'Advanced Surgery and Implants (40 hours)', org: 'FACOP, Bauru, Brazil', date: '2024' },
+      { title: 'Advanced Surgery', org: 'Dr Javier Mayor, Madrid', date: '2024' },
+      {
+        title: 'Dental CBCT Justification and Image Interpretation, Levels 1 and 2',
+        org: 'Cavendish Imaging, London',
+        date: '2024',
+      },
+      { title: 'Aligner Therapy Level II', org: 'Ordoline, Vilnius, Lithuania', date: '2023' },
+    ],
     experienceTitle: 'Experience',
     experience: [
       {
@@ -2547,7 +2583,7 @@ const en: SiteCopy = {
         org: 'Dental Art Implant Clinics, London',
         period: '2022 - present',
         bullets: [
-          'Complex implant treatments and full-mouth rehabilitations with a fully digital workflow (CBCT and intraoral scanning).',
+          'Complex implant treatments and full-mouth rehabilitations with a fully digital workflow (CBCT, plus 3Shape and Medit intraoral scanners).',
           'Awarded Dentist of the Year 2024 for clinical results and patient satisfaction.',
         ],
       },
@@ -2575,7 +2611,7 @@ const en: SiteCopy = {
       'Outside the clinic, my family comes first: I have two sons I love spending time with. I enjoy tennis, travelling, cooking and staying active.',
   },
   reviewsPage: {
-    lead: 'Real patient reviews, unfiltered. Here are some of the people who have trusted Dr Vila with their care.',
+    lead: 'Real patient reviews, unfiltered. Most were written in English by patients Dr Vila treats in London, where she also practises; the rest come from her patients in Málaga.',
     basedOn: 'based on {count} reviews on Google and Trustpilot',
     malagaTitle: 'In Málaga',
     londonTitle: 'In London, where Dr Vila also practises',
@@ -2583,7 +2619,7 @@ const en: SiteCopy = {
   },
   faqPage: {
     title: 'Frequently asked questions',
-    lead: 'The questions my patients ask most, answered clearly. If yours is not here, message me and I will answer it myself.',
+    lead: 'The questions my patients ask most, answered clearly, including whether your treatment and quote can be in English. If yours is not here, message me and I will answer it myself.',
     items: [
       {
         id: 'implantCost',

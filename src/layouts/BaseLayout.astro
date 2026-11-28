@@ -28,8 +28,10 @@ interface Props {
   // Page-specific structured-data extensions (prices and FAQ pages).
   offers?: { name: string; price: number }[];
   faq?: FaqItem[];
+  // Guide pages: the headline and dates for the Article markup.
+  article?: { headline: string; published: string; updated: string };
 }
-const { lang, page, title, description, image, offers, faq } = Astro.props;
+const { lang, page, title, description, image, offers, faq, article } = Astro.props;
 const t = content[lang];
 
 const metaKeys = ['home', 'about', 'treatments', 'gallery', 'reviews', 'contact', 'products', 'faq', 'guides'] as const;
@@ -98,7 +100,11 @@ const alternates = [
       )
     }
 
-    <StructuredData offers={offers} faq={faq} />
+    <StructuredData
+      offers={offers}
+      faq={faq}
+      article={article && { ...article, description: pageDesc, url: canonical, lang }}
+    />
 
     <ClientRouter fallback="swap" />
   </head>

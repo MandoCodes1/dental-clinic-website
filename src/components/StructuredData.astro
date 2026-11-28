@@ -7,15 +7,25 @@ import type { FaqItem } from '~/content/site';
 // sites reviewing OTHER businesses) and openingHours (the clinic is by
 // appointment with variable Málaga periods, so fixed hours would be inaccurate).
 // Treatment pages pass `offers` ("desde" figures, hence minPrice) and the FAQ
-// page passes `faq`; both extend the same single @graph.
+// page passes `faq`; both extend the same single @graph. Guide pages pass
+// `article` so the guide is attributed to the dentist and carries its dates.
 interface Props {
   offers?: { name: string; price: number }[];
   faq?: FaqItem[];
+  article?: { headline: string; description: string; url: string; lang: string; published: string; updated: string };
 }
-const { offers, faq } = Astro.props;
+const { offers, faq, article } = Astro.props;
 
 const clinicId = `${SITE.domain}/#clinic`;
 const personId = `${SITE.domain}/#dentist`;
+
+const university = (name: string) => ({ '@type': 'CollegeOrUniversity', name });
+const credential = (name: string, category: string, school: string) => ({
+  '@type': 'EducationalOccupationalCredential',
+  name,
+  credentialCategory: category,
+  recognizedBy: university(school),
+});
 
 const schema = {
   '@context': 'https://schema.org',
@@ -39,6 +49,7 @@ const schema = {
       },
       geo: { '@type': 'GeoCoordinates', latitude: CLINIC.geo.latitude, longitude: CLINIC.geo.longitude },
       areaServed: { '@type': 'City', name: 'Málaga' },
+      knowsLanguage: ['es', 'en'],
       sameAs: [CLINIC.gbpUrl, CLINIC.mapsPlaceUrl],
       founder: { '@id': personId },
       ...(offers?.length && {
@@ -62,12 +73,35 @@ const schema = {
       worksFor: { '@id': clinicId },
       url: SITE.domain,
       sameAs: [CLINIC.linkedin, CLINIC.doctoralia],
+      knowsLanguage: ['es', 'en'],
       identifier: {
         '@type': 'PropertyValue',
         propertyID: 'GDC',
         value: CLINIC.gdc,
       },
+      hasCredential: [
+        credential('Licenciatura en Medicina y Cirugía', 'degree', 'Universidad de Málaga'),
+        credential('Licenciatura en Odontología', 'degree', 'Universidad Iberoamericana (UNIBE)'),
+        credential('Máster en Implantología', 'master', 'Universitat Internacional de Catalunya'),
+        credential('Máster en Medicina Estética', 'master', 'Universidad de Córdoba'),
+      ],
     },
+    ...(article
+      ? [
+          {
+            '@type': 'Article',
+            headline: article.headline,
+            description: article.description,
+            url: article.url,
+            inLanguage: article.lang,
+            image: `${SITE.domain}${SITE.ogImage}`,
+            datePublished: article.published,
+            dateModified: article.updated,
+            author: { '@id': personId },
+            publisher: { '@id': clinicId },
+          },
+        ]
+      : []),
     ...(faq?.length
       ? [
           {
