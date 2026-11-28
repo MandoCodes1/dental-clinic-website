@@ -818,7 +818,7 @@ const es: SiteCopy = {
       whyMeExtra: {
         title: 'Formación específica en estética',
         description:
-          'Formada en estética en la Universidad de Córdoba, con el composite trabajado capa a capa y sin prisas.',
+          'Formada en composite y estética dental en el Colegio de Dentistas de Barcelona y en carillas de porcelana en el de Málaga, y con un máster en Medicina Estética por la Universidad de Córdoba. El composite se trabaja capa a capa y sin prisas.',
       },
       priceGroup: {
         title: 'Precios de estética dental',
@@ -2123,7 +2123,7 @@ const en: SiteCopy = {
       whyMeExtra: {
         title: 'Specific training in aesthetics',
         description:
-          'Trained in aesthetics at the University of Córdoba, working the composite layer by layer, taking the time it needs.',
+          'Trained in composite and dental aesthetics with the Barcelona Dental Association and in porcelain veneers with the Málaga Dental Association, with a Master’s in Aesthetic Medicine from the University of Córdoba. The composite is built up layer by layer, taking the time it needs.',
       },
       priceGroup: {
         title: 'Cosmetic dentistry prices',
