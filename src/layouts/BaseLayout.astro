@@ -28,7 +28,7 @@ interface Props {
   // Page-specific structured-data extensions (prices and FAQ pages).
   offers?: { name: string; price: number }[];
   faq?: FaqItem[];
-  // Guide pages: the headline and dates for the Article markup.
+  // Guide pages: the headline and dates (YYYY-MM-DD) for the Article markup.
   article?: { headline: string; published: string; updated: string };
 }
 const { lang, page, title, description, image, offers, faq, article } = Astro.props;
