@@ -1277,7 +1277,7 @@ const es: SiteCopy = {
     memberships: [
       'Licenciada en Medicina y Cirugía',
       'Licenciada en Odontología',
-      'Ilustre Colegio de Dentistas de Málaga (colegiada desde 1994)',
+      `Ilustre Colegio de Dentistas de Málaga, n.º de colegiada ${CLINIC.colegiado} (desde 1994)`,
       'Royal College of Surgeons of Ireland (RCSI), afiliada desde 2021',
       'Registro GDC (Reino Unido): 287705',
     ],
@@ -2602,7 +2602,7 @@ const en: SiteCopy = {
     memberships: [
       'Degree in Medicine and Surgery',
       'Degree in Dentistry',
-      'Official College of Dentists of Málaga (registered since 1994)',
+      `Official College of Dentists of Málaga, registration no. ${CLINIC.colegiado} (since 1994)`,
       'Royal College of Surgeons of Ireland (RCSI), affiliate since 2021',
       'GDC registration (United Kingdom): 287705',
     ],

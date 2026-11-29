@@ -69,16 +69,21 @@ const schema = {
       '@type': 'Person',
       '@id': personId,
       name: 'Dra. Eugenia Vila',
+      // Legal name, as on her colegio registration and Doctoralia profile.
+      alternateName: 'María Eugenia Vila García',
       jobTitle: 'Dentista',
       worksFor: { '@id': clinicId },
       url: SITE.domain,
       sameAs: [CLINIC.linkedin, CLINIC.doctoralia],
       knowsLanguage: ['es', 'en'],
-      identifier: {
-        '@type': 'PropertyValue',
-        propertyID: 'GDC',
-        value: CLINIC.gdc,
-      },
+      identifier: [
+        { '@type': 'PropertyValue', propertyID: 'GDC', value: CLINIC.gdc },
+        {
+          '@type': 'PropertyValue',
+          propertyID: 'Ilustre Colegio Oficial de Dentistas de Málaga',
+          value: CLINIC.colegiado,
+        },
+      ],
       hasCredential: [
         credential('Licenciatura en Medicina y Cirugía', 'degree', 'Universidad de Málaga'),
         credential('Licenciatura en Odontología', 'degree', 'Universidad Iberoamericana (UNIBE)'),
