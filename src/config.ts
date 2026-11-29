@@ -33,6 +33,8 @@ export const CLINIC = {
   linkedin: 'https://www.linkedin.com/in/eugenia-vila-garcia/',
   doctoralia: 'https://www.doctoralia.es/maria-eugenia-vila-garcia/dentista/malaga',
   gdc: '287705',
+  // Ilustre Colegio Oficial de Dentistas de Málaga registration.
+  colegiado: '29001453',
   awardYear: 2024,
   // In practice since 1994; computed at build time so the figure never goes stale.
   years: new Date().getFullYear() - 1994,
