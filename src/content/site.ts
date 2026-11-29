@@ -401,7 +401,7 @@ const es: SiteCopy = {
     guidePrompt: 'Si quieres entenderlo con calma:',
     quality: {
       title: 'La misma calidad que ofrezco en Londres',
-      lead: 'Cada tratamiento lo hago yo misma, con calma y sin atajos: los mismos materiales, protocolos y laboratorios que uso en la clínica de implantes de Londres donde ejerzo. No doy un caso por terminado hasta que el resultado es perfecto, y no tienes que creerme: todo esto se puede comprobar.',
+      lead: 'Cada tratamiento lo hago yo misma, con calma y sin atajos: los mismos materiales, protocolos y laboratorios que uso en la clínica de implantes de Londres donde ejerzo. No doy un caso por terminado sin revisarlo contigo, y no tienes que creerme: todo esto se puede comprobar.',
       points: [
         {
           title: `${CLINIC.years} años de experiencia`,
@@ -517,7 +517,7 @@ const es: SiteCopy = {
           {
             title: 'Colocación del implante',
             description:
-              'Con anestesia local y técnica mínimamente invasiva. No duele, y sorprende lo llevadera que es.',
+              'Con anestesia local y técnica mínimamente invasiva. Lo habitual es notar presión, no dolor, y a muchos pacientes les sorprende lo llevadera que es.',
           },
           {
             title: 'Osteointegración',
@@ -627,7 +627,7 @@ const es: SiteCopy = {
           {
             title: 'La intervención',
             description:
-              'Con anestesia local no duele: notarás presión, nada más. Técnica cuidadosa que respeta el hueso y la encía.',
+              'Con anestesia local lo normal es notar presión, no dolor. Técnica cuidadosa que respeta el hueso y la encía.',
           },
           {
             title: 'Cuidados en casa',
@@ -1364,7 +1364,7 @@ const es: SiteCopy = {
         id: 'implantPain',
         question: '¿Duele ponerse un implante?',
         answer:
-          'La colocación se hace con anestesia local y no duele; la mayoría de mis pacientes se sorprende de lo llevadero que resulta. Las molestias de los primeros días se controlan bien con la pauta que te doy por escrito, y me tienes a un WhatsApp para cualquier duda.',
+          'La colocación se hace con anestesia local, así que lo normal es notar presión pero no dolor; la mayoría de mis pacientes se sorprende de lo llevadero que resulta. Las molestias de los primeros días se controlan bien con la pauta que te doy por escrito, y me tienes a un WhatsApp para cualquier duda.',
       },
       {
         id: 'extractionAftercare',
@@ -1412,7 +1412,7 @@ const es: SiteCopy = {
         id: 'extractionPain',
         question: '¿Duele una extracción?',
         answer:
-          'Con anestesia local, no: durante la intervención notas presión, pero no dolor. Después puede haber molestias unos días, que se controlan bien con la pauta que te doy por escrito. La mayoría de mis pacientes me dice que fue mucho mejor de lo que esperaba.',
+          'Con anestesia local, lo normal es que no: durante la intervención se nota presión, no dolor. Después puede haber molestias unos días, que se controlan bien con la pauta que te doy por escrito. La mayoría de mis pacientes me dice que fue mucho mejor de lo que esperaba.',
       },
       {
         id: 'wisdomTeeth',
@@ -1430,7 +1430,7 @@ const es: SiteCopy = {
         id: 'alignersRetention',
         question: '¿Y cuando termine? ¿Se pueden volver a mover los dientes?',
         answer:
-          'Los dientes tienden a moverse durante toda la vida, por eso el tratamiento termina con una retención que mantiene el resultado. Es sencilla de llevar y es la diferencia entre una sonrisa alineada unos años y una alineada para siempre.',
+          'Los dientes tienden a moverse durante toda la vida, por eso el tratamiento termina con una retención que mantiene el resultado. Es sencilla de llevar, y llevarla como te indico es lo que mantiene los dientes en su sitio con los años.',
       },
       {
         id: 'whiteningEnamel',
@@ -1717,7 +1717,7 @@ const en: SiteCopy = {
     guidePrompt: 'Want the longer answer?',
     quality: {
       title: 'The same quality I deliver in London',
-      lead: 'I carry out every treatment myself, calmly and without shortcuts: the same materials, protocols and laboratories I use at the London implant clinic where I practise. I do not consider a case finished until the result is perfect, and none of it rests on my word alone: all of it can be checked.',
+      lead: 'I carry out every treatment myself, calmly and without shortcuts: the same materials, protocols and laboratories I use at the London implant clinic where I practise. I do not consider a case finished until I have reviewed it with you, and none of it rests on my word alone: all of it can be checked.',
       points: [
         {
           title: `${CLINIC.years} years of experience`,
@@ -1840,7 +1840,7 @@ const en: SiteCopy = {
           {
             title: 'Implant placement',
             description:
-              'Under local anaesthetic, with minimally invasive technique. It does not hurt, and it is surprisingly manageable.',
+              'Under local anaesthetic, with minimally invasive technique. Most patients feel pressure rather than pain, and many are surprised by how manageable it is.',
           },
           {
             title: 'Osseointegration',
@@ -1951,7 +1951,7 @@ const en: SiteCopy = {
           {
             title: 'The procedure',
             description:
-              'With local anaesthetic it does not hurt: you will feel pressure, nothing more. A careful technique that preserves bone and gum.',
+              'With local anaesthetic you will normally feel pressure, not pain. A careful technique that preserves bone and gum.',
           },
           {
             title: 'Aftercare at home',
@@ -2689,7 +2689,7 @@ const en: SiteCopy = {
         id: 'implantPain',
         question: 'Does getting an implant hurt?',
         answer:
-          'Placement is done under local anaesthetic and does not hurt; most of my patients are surprised by how manageable it is. Any discomfort over the first few days is easily managed by following the written instructions I give you, and I am one WhatsApp message away for any question.',
+          'Placement is done under local anaesthetic, so you will normally feel pressure but not pain; most of my patients are surprised by how manageable it is. Any discomfort over the first few days is easily managed by following the written instructions I give you, and I am one WhatsApp message away for any question.',
       },
       {
         id: 'extractionAftercare',
@@ -2737,7 +2737,7 @@ const en: SiteCopy = {
         id: 'extractionPain',
         question: 'Does an extraction hurt?',
         answer:
-          'With local anaesthetic, no: during the procedure you feel pressure, but not pain. There can be some discomfort for a few days afterwards, well controlled with the written instructions I give you. Most of my patients tell me it was far better than they expected.',
+          'With local anaesthetic, normally not: during the procedure you feel pressure rather than pain. There can be some discomfort for a few days afterwards, well controlled with the written instructions I give you. Most of my patients tell me it was far better than they expected.',
       },
       {
         id: 'wisdomTeeth',
@@ -2755,7 +2755,7 @@ const en: SiteCopy = {
         id: 'alignersRetention',
         question: 'And when I finish? Can the teeth move again?',
         answer:
-          'Teeth tend to move throughout life, which is why treatment ends with retention that holds the result. It is easy to wear, and it is the difference between a smile that stays aligned for a few years and one that stays aligned for good.',
+          'Teeth tend to move throughout life, which is why treatment ends with retention that holds the result. It is easy to wear, and wearing it as I advise is what keeps your teeth in place over the years.',
       },
       {
         id: 'whiteningEnamel',
