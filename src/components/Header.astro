@@ -352,6 +352,9 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
     if (event.pointerType !== 'mouse') return;
     const btn = toggleIn(event.target);
     if (!btn || btn.getAttribute('aria-expanded') === 'true') return;
+    // Moving within the same dropdown (onto the chevron, say) is not a new hover,
+    // so a menu just closed by click or Escape stays closed.
+    if (toggleIn(event.relatedTarget) === btn) return;
     setDropdown(btn, true);
     btn.dataset.hoverOpen = 'true';
   });

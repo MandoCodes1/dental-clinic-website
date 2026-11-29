@@ -127,5 +127,8 @@ const textId = `review-${hash.toString(36)}`;
     const expanded = quote.classList.toggle('line-clamp-6') === false;
     btn.setAttribute('aria-expanded', String(expanded));
     btn.textContent = (expanded ? btn.dataset.labelLess : btn.dataset.labelMore) ?? '';
+    // A quote that fits at the current width collapses to the same height, so no
+    // resize fires to hide its button; recheck here instead.
+    if (!expanded) syncReviewToggles();
   });
 </script>

@@ -92,6 +92,9 @@ test.describe('home WhatsApp form', () => {
 
   test('a filled form opens WhatsApp with the name and message', async ({ page }) => {
     await page.goto('/');
+    // Answer wa.me locally so the test checks the link the form builds, not
+    // whether WhatsApp's servers respond.
+    await page.context().route('**/wa.me/**', (route) => route.fulfill({ status: 200, body: '' }));
     await page.fill('#visit-name', 'Ana');
     await page.fill('#visit-message', 'Quería una revisión');
     const [popup] = await Promise.all([page.waitForEvent('popup'), page.click('#visit-form button[type="submit"]')]);
@@ -154,5 +157,33 @@ test.describe('review "Leer más" toggles', () => {
     await button.click();
     await expect(button).toHaveAttribute('aria-expanded', 'false');
     await expect(button).toHaveText('Leer más');
+  });
+
+  // A quote that fits once the card is wider has the same height expanded and
+  // collapsed, so no resize fires when it is collapsed again; the click itself
+  // has to recheck it.
+  test('drop the button when a review collapsed after rotating no longer clips', async ({ page }) => {
+    await page.setViewportSize({ width: 1024, height: 900 });
+    await page.goto('/resenas');
+    await expect.poll(() => reviewToggleMismatches(page)).toEqual([]);
+    const clippedFirst = await page.$$eval('[data-review-toggle]:not(.hidden)', (bs) =>
+      bs.map((b) => b.getAttribute('aria-controls'))
+    );
+    await page.setViewportSize({ width: 768, height: 900 });
+    await expect.poll(() => reviewToggleMismatches(page)).toEqual([]);
+    const fitsSecond = await page.$$eval('[data-review-toggle].hidden', (bs) =>
+      bs.map((b) => b.getAttribute('aria-controls'))
+    );
+    const id = clippedFirst.find((c) => fitsSecond.includes(c));
+    test.skip(!id, 'no review clips at 1024px but fits at 768px');
+    await page.setViewportSize({ width: 1024, height: 900 });
+    const button = page.locator(`[data-review-toggle][aria-controls="${id}"]`);
+    await expect(button).toBeVisible();
+    await button.click();
+    await expect(button).toHaveAttribute('aria-expanded', 'true');
+    await page.setViewportSize({ width: 768, height: 900 });
+    await button.click();
+    await expect(button).toHaveAttribute('aria-expanded', 'false');
+    await expect.poll(() => reviewToggleMismatches(page)).toEqual([]);
   });
 });
