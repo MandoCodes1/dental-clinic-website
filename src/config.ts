@@ -100,6 +100,13 @@ export const GUIDES = [
     published: '2026-08-16',
     updated: '2026-08-23',
   },
+  {
+    id: 'alignersCost',
+    route: 'guideAlignersCost',
+    icon: 'tabler:mood-smile',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
 ] as const satisfies readonly { id: string; route: RouteKey; icon: string; published: string; updated: string }[];
 
 export type GuideId = (typeof GUIDES)[number]['id'];
@@ -114,7 +121,7 @@ export type GuideId = (typeof GUIDES)[number]['id'];
 export const TREATMENTS = [
   { id: 'implants', route: 'treatmentImplants', icon: 'tabler:dental', guide: 'implantCost' },
   { id: 'oralSurgery', route: 'treatmentOralSurgery', icon: 'tabler:medical-cross' },
-  { id: 'orthodontics', route: 'treatmentOrthodontics', icon: 'tabler:mood-smile' },
+  { id: 'orthodontics', route: 'treatmentOrthodontics', icon: 'tabler:mood-smile', guide: 'alignersCost' },
   { id: 'aesthetics', route: 'treatmentAesthetics', icon: 'tabler:sparkles' },
   { id: 'general', route: 'treatmentGeneral', icon: 'tabler:dental-broken', guide: 'chooseDentist' },
   { id: 'crowns', route: 'treatmentCrowns', icon: 'tabler:crown', guide: 'implantCost' },
