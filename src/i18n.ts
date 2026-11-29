@@ -28,6 +28,10 @@ export const ROUTES = {
     es: '/guias/como-elegir-dentista-malaga',
     en: '/en/guides/how-to-choose-a-dentist-malaga',
   },
+  guideAlignersCost: {
+    es: '/guias/precio-ortodoncia-invisible-malaga',
+    en: '/en/guides/clear-aligners-cost-malaga',
+  },
   reviews: { es: '/resenas', en: '/en/reviews' },
   gallery: { es: '/galeria', en: '/en/gallery' },
   products: { es: '/productos', en: '/en/products' },

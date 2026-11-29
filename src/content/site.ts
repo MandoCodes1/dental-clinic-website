@@ -1094,6 +1094,71 @@ const es: SiteCopy = {
         message: 'Hola, me gustaría saber qué costaría un implante en mi caso.',
       },
     },
+    alignersCost: {
+      navLabel: 'Precio de la ortodoncia invisible',
+      card: {
+        title: '¿Cuánto cuesta la ortodoncia invisible en Málaga?',
+        description:
+          'Qué cuesta una arcada y qué cuestan las dos, de qué depende la cifra final y qué preguntar antes de empezar.',
+      },
+      meta: {
+        title: '¿Cuánto cuesta la ortodoncia invisible en Málaga? - Dra. Eugenia Vila',
+        description: `Ortodoncia invisible en Málaga: alineadores Ordoline desde ${formatPrice(PRICES.aligners, 'es')} una arcada y, de forma orientativa, desde ${formatPrice(PRICES.alignersBothArches, 'es')} las dos. Cómo funciona y cuánto dura.`,
+      },
+      title: '¿Cuánto cuesta la ortodoncia invisible en Málaga?',
+      lead: `En mi consulta de El Palo, la ortodoncia invisible con alineadores Ordoline cuesta desde ${formatPrice(PRICES.aligners, 'es')} si hay que mover una sola arcada y, de forma orientativa, desde ${formatPrice(PRICES.alignersBothArches, 'es')} si hay que mover las dos. Aquí te explico de qué depende la cifra final y qué conviene preguntar en cualquier clínica antes de empezar.`,
+      sections: [
+        {
+          title: 'Una arcada o las dos',
+          body: [
+            `La arcada es cada una de las dos filas de dientes, la de arriba y la de abajo. Si solo hay que corregir una, el tratamiento cuesta desde ${formatPrice(PRICES.aligners, 'es')}. Si hay que mover las dos, la cifra orientativa parte de ${formatPrice(PRICES.alignersBothArches, 'es')}.`,
+            'Muchos casos acaban necesitando las dos, aunque lo que molesta se vea solo arriba, porque los dientes de arriba y los de abajo tienen que encajar al morder. En la valoración te digo cuál es tu caso.',
+          ],
+        },
+        {
+          title: 'De qué depende el precio final',
+          body: [
+            'Sobre todo de cuánto hay que mover. Cerrar un pequeño hueco o recolocar unos dientes que se han movido años después de una ortodoncia antigua necesita menos juegos de alineadores que corregir un apiñamiento marcado. Cuanto más hay que mover, más juegos y más meses de tratamiento.',
+            'Por eso no doy una cifra cerrada sin ver tu boca. Después de la valoración y de la simulación 3D recibes el presupuesto por escrito, y ese es el precio que pagas.',
+          ],
+        },
+        {
+          title: 'Cómo es el proceso',
+          body: [
+            'La primera valoración es gratuita. Te exploro, escucho qué te gustaría corregir y te explico si los alineadores encajan en tu caso.',
+            'Antes de empezar ves en una simulación 3D cómo se moverán tus dientes y cómo está previsto que quede tu sonrisa, de modo que decides con la información delante y no a ciegas.',
+            'Durante el tratamiento los controles los hago yo misma, no un auxiliar. Compruebo que los dientes avanzan según lo previsto y corrijo a tiempo si algo se desvía. Al terminar, una retención mantiene los dientes en su sitio.',
+            'Si te viene mejor, el pago se puede fraccionar a lo largo del tratamiento. Lo concretamos en la consulta.',
+          ],
+        },
+        {
+          title: 'Cuánto dura y cuántas horas al día',
+          body: [
+            'Las correcciones sencillas pueden resolverse en pocos meses, y las más completas superan el año. La simulación 3D te da la duración estimada de tu plan antes de empezar.',
+            'Los alineadores se llevan unas 22 horas al día. Solo te los quitas para comer y para cepillarte los dientes. Esto es lo más importante del tratamiento, porque un alineador que pasa el día en su estuche no mueve nada.',
+          ],
+        },
+        {
+          title: 'Los alineadores Ordoline',
+          body: [
+            'Ordoline fabrica alineadores transparentes hechos a medida para cada paciente. En 2023 completé su curso de nivel II en Vilna, y son los alineadores con los que trabajo en la consulta.',
+          ],
+        },
+        {
+          title: 'Qué preguntar antes de decidir',
+          body: [
+            '¿Quién planifica el tratamiento y quién hace los controles?',
+            '¿El presupuesto es cerrado y por escrito? ¿Incluye las dos arcadas o solo una? Muchas diferencias de precio entre clínicas vienen de comparar una arcada con dos.',
+            '¿Verás la simulación 3D antes de empezar el tratamiento? ¿Qué pasa al terminar, y qué retención vas a llevar?',
+          ],
+        },
+      ],
+      cta: {
+        title: '¿Quieres saber qué costaría en tu caso?',
+        body: 'Escríbeme por WhatsApp, cuéntame qué te gustaría corregir y te oriento sin compromiso.',
+        message: 'Hola, me gustaría saber qué costaría la ortodoncia invisible en mi caso.',
+      },
+    },
     englishDentist: {
       navLabel: 'Dentista que habla inglés',
       card: {
@@ -2417,6 +2482,71 @@ const en: SiteCopy = {
         title: 'Want to know what it would cost in your case?',
         body: 'Message me on WhatsApp, tell me which tooth is missing and I will tell you how I would approach it, with no obligation.',
         message: 'Hello, I would like to know what an implant would cost in my case.',
+      },
+    },
+    alignersCost: {
+      navLabel: 'Clear aligner cost',
+      card: {
+        title: 'How much do clear aligners cost in Málaga?',
+        description:
+          'What one arch and both arches cost, what changes the final figure and what to ask before you start.',
+      },
+      meta: {
+        title: 'How much do clear aligners cost in Málaga? - Dr Eugenia Vila',
+        description: `Clear aligner prices in Málaga: Ordoline aligners from ${formatPrice(PRICES.aligners, 'en')} for one arch and, as a guide, from ${formatPrice(PRICES.alignersBothArches, 'en')} for both. How it works, how long it takes and what to ask.`,
+      },
+      title: 'How much do clear aligners cost in Málaga?',
+      lead: `At my practice in El Palo, invisible orthodontics with Ordoline clear aligners starts from ${formatPrice(PRICES.aligners, 'en')} when only one arch needs moving and, as a guide, from ${formatPrice(PRICES.alignersBothArches, 'en')} when both do. Below I explain what the final figure depends on and what to ask at any clinic before you start.`,
+      sections: [
+        {
+          title: 'One arch or both',
+          body: [
+            `An arch is one row of teeth, upper or lower. If only one needs correcting, treatment starts from ${formatPrice(PRICES.aligners, 'en')}. If both need moving, the guide figure starts from ${formatPrice(PRICES.alignersBothArches, 'en')}.`,
+            'Many cases end up needing both, even when what bothers you is only visible at the top, because your upper and lower teeth have to meet properly when you bite. I tell you which applies to you at the assessment.',
+          ],
+        },
+        {
+          title: 'What the final price depends on',
+          body: [
+            'Mostly on how much movement is needed. Closing a small gap, or realigning teeth that have shifted years after an old brace, takes fewer sets of aligners than correcting marked crowding. The more movement is needed, the more sets and the more months of treatment.',
+            'That is why I do not give a fixed figure without seeing your mouth. After the assessment and the 3D simulation you receive a written quote, and that is the price you pay.',
+          ],
+        },
+        {
+          title: 'How the process works',
+          body: [
+            'The first assessment is free. I examine you, listen to what you would like to change and tell you whether aligners suit your case.',
+            'Before you start, a 3D simulation shows how your teeth will move and how your smile is planned to look, so you decide with the information in front of you.',
+            'I do every check-up myself, not an assistant. I make sure your teeth are moving as planned and correct course early if something drifts. When treatment ends, a retainer keeps your teeth in place.',
+            'If it suits you better, payment can be spread over the course of treatment. We agree the details at the practice.',
+          ],
+        },
+        {
+          title: 'How long it takes and how many hours a day',
+          body: [
+            'Simple corrections can be done in a few months, while more involved ones take over a year. The 3D simulation gives you the estimated length of your plan before you start.',
+            'Aligners are worn about 22 hours a day. You only take them out to eat and to brush your teeth. This matters more than anything else in the treatment, because an aligner that spends the day in its case moves nothing.',
+          ],
+        },
+        {
+          title: 'Ordoline aligners',
+          body: [
+            'Ordoline makes clear aligners tailored to each patient. In 2023 I completed their Level II course in Vilnius, and they are the aligners I work with at the practice.',
+          ],
+        },
+        {
+          title: 'What to ask before you decide',
+          body: [
+            'Who plans the treatment and who does the check-ups?',
+            'Is the quote fixed and in writing? Does it cover both arches or only one? Many price differences between clinics come from comparing one arch with two.',
+            'Will you see the 3D simulation before treatment starts? What happens when it ends, and which retainer will you wear?',
+          ],
+        },
+      ],
+      cta: {
+        title: 'Want to know what it would cost in your case?',
+        body: 'Message me on WhatsApp, tell me what you would like to correct and I will guide you with no obligation.',
+        message: 'Hello, I would like to know what clear aligners would cost in my case.',
       },
     },
     englishDentist: {
