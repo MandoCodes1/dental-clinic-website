@@ -33,11 +33,16 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
 <header class="sticky top-0 z-40 border-b border-brand-blue/10 bg-cream/90 backdrop-blur">
   <div class="container-page flex h-16 items-center justify-between gap-4">
     <a href={homeHref} class="flex items-center gap-2.5" aria-label="Dra. Eugenia Vila">
-      <Image src={logo} alt="" width={435} height={316} class="h-9 w-auto" />
+      {
+        /* Shown at h-9 (36px tall, about 50px wide), so it ships at that size and
+          its retina multiples rather than the 435px source; above the fold on
+          every page, so it is not lazy-loaded. */
+      }
+      <Image src={logo} alt="" width={50} densities={[1, 2, 3]} loading="eager" class="h-9 w-auto" />
       <span class="font-heading text-lg font-semibold text-brand-deep">Dra. Eugenia Vila</span>
     </a>
 
-    <nav class="hidden items-center gap-5 lg:flex xl:gap-6" aria-label={t.nav.home}>
+    <nav class="hidden items-center gap-5 lg:flex xl:gap-6" aria-label={t.a11y.mainNav}>
       <a
         href={home.href}
         class:list={[
@@ -60,7 +65,7 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
         {about.label}
       </a>
 
-      <div class="group relative">
+      <div class="relative" data-dropdown>
         <button
           type="button"
           data-dropdown-toggle
@@ -75,13 +80,13 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
           <Icon name="tabler:chevron-down" class="h-4 w-4" />
         </button>
         {
-          /* group-hover opens on hover too (the click toggle stays for touch and
-          keyboard); the before: strip bridges the mt-3 gap so the pointer can
-          travel from the trigger into the menu without it closing. */
+          /* Hover opens the menu too (see the script below; the click toggle stays
+          for touch and keyboard). The before: strip bridges the mt-3 gap so the
+          pointer can travel from the trigger into the menu without it closing. */
         }
         <div
           id="treatments-menu"
-          class="absolute left-0 top-full mt-3 hidden w-64 rounded-xl border border-brand-blue/10 bg-cream p-2 shadow-lg before:absolute before:inset-x-0 before:-top-3 before:h-3 before:content-[''] group-hover:block"
+          class="absolute left-0 top-full mt-3 hidden w-64 rounded-xl border border-brand-blue/10 bg-cream p-2 shadow-lg before:absolute before:inset-x-0 before:-top-3 before:h-3 before:content-['']"
         >
           <a
             href={ROUTES.treatments[lang]}
@@ -122,7 +127,7 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
         {reviews.label}
       </a>
 
-      <div class="group relative">
+      <div class="relative" data-dropdown>
         <button
           type="button"
           data-dropdown-toggle
@@ -138,7 +143,7 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
         </button>
         <div
           id="more-menu"
-          class="absolute right-0 top-full mt-3 hidden w-60 rounded-xl border border-brand-blue/10 bg-cream p-2 shadow-lg before:absolute before:inset-x-0 before:-top-3 before:h-3 before:content-[''] group-hover:block"
+          class="absolute right-0 top-full mt-3 hidden w-60 rounded-xl border border-brand-blue/10 bg-cream p-2 shadow-lg before:absolute before:inset-x-0 before:-top-3 before:h-3 before:content-['']"
         >
           {
             navMore.map((item) => (
@@ -189,6 +194,8 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
         aria-expanded="false"
         aria-controls="mobile-menu"
         aria-label={t.a11y.openMenu}
+        data-label-open={t.a11y.openMenu}
+        data-label-close={t.a11y.closeMenu}
       >
         <Icon name="tabler:menu-2" class="h-6 w-6" />
       </button>
@@ -200,7 +207,7 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
       behind an extra tap for less tech-confident visitors. */
   }
   <div id="mobile-menu" class="hidden border-t border-brand-blue/10 bg-cream lg:hidden">
-    <nav class="container-page flex flex-col divide-y divide-brand-blue/10 py-2" aria-label={t.nav.home}>
+    <nav class="container-page flex flex-col divide-y divide-brand-blue/10 py-2" aria-label={t.a11y.mainNav}>
       <a
         href={home.href}
         class:list={['px-2 py-3 text-base font-medium', home.active ? 'text-brand-blue' : 'text-ink/80']}
@@ -288,13 +295,21 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
 </header>
 
 <script>
+  // The label has to follow the state: a screen reader user hearing "Abrir menú"
+  // on an open menu has no way to tell that the same button closes it.
+  function setMobileMenu(btn: HTMLElement, menu: HTMLElement, open: boolean) {
+    menu.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', String(open));
+    const label = open ? btn.dataset.labelClose : btn.dataset.labelOpen;
+    if (label) btn.setAttribute('aria-label', label);
+  }
+
   function initMenu() {
     const btn = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
     if (!btn || !menu) return;
     btn.addEventListener('click', () => {
-      const isOpen = menu.classList.toggle('hidden') === false;
-      btn.setAttribute('aria-expanded', String(isOpen));
+      setMobileMenu(btn, menu, menu.classList.contains('hidden'));
     });
   }
   document.addEventListener('astro:page-load', initMenu);
@@ -309,13 +324,59 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
     return document.getElementById(btn.getAttribute('aria-controls') ?? '');
   }
 
+  // Every way of opening or closing a menu goes through here, so aria-expanded
+  // always matches what is on screen.
+  function setDropdown(btn: HTMLElement, open: boolean) {
+    const menu = menuFor(btn);
+    if (!menu) return;
+    menu.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', String(open));
+    if (!open) delete btn.dataset.hoverOpen;
+  }
+
   function closeDropdown(btn: HTMLElement): boolean {
     const menu = menuFor(btn);
     if (!menu || menu.classList.contains('hidden')) return false;
-    menu.classList.add('hidden');
-    btn.setAttribute('aria-expanded', 'false');
+    setDropdown(btn, false);
     return true;
   }
+
+  function toggleIn(el: EventTarget | null): HTMLElement | null {
+    const wrap = el instanceof Element ? el.closest('[data-dropdown]') : null;
+    return wrap?.querySelector<HTMLElement>('[data-dropdown-toggle]') ?? null;
+  }
+
+  // Mouse hover only: touch taps also fire pointer events and must stay on the
+  // click toggle.
+  document.addEventListener('pointerover', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    const btn = toggleIn(event.target);
+    if (!btn || btn.getAttribute('aria-expanded') === 'true') return;
+    // Moving within the same dropdown (onto the chevron, say) is not a new hover,
+    // so a menu just closed by click or Escape stays closed.
+    if (toggleIn(event.relatedTarget) === btn) return;
+    setDropdown(btn, true);
+    btn.dataset.hoverOpen = 'true';
+  });
+
+  document.addEventListener('pointerout', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    const btn = toggleIn(event.target);
+    if (!btn || btn.dataset.hoverOpen !== 'true') return;
+    if (toggleIn(event.relatedTarget) === btn) return;
+    setDropdown(btn, false);
+  });
+
+  // Tabbing past the last link closes the menu, so it does not stay open over
+  // the page with nothing focused inside it. Only a move to another focusable
+  // element counts: a click on the menu's padding or divider also blurs the
+  // button, but with no relatedTarget, and must leave the menu open. Clicks
+  // that land outside are closed by the click handler below.
+  document.addEventListener('focusout', (event) => {
+    const btn = toggleIn(event.target);
+    if (!btn || !event.relatedTarget || toggleIn(event.relatedTarget) === btn) return;
+    closeDropdown(btn);
+  });
 
   document.addEventListener('click', (event) => {
     const target = event.target instanceof Element ? event.target : null;
@@ -330,11 +391,13 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
       }
     }
     if (clicked) {
-      const menu = menuFor(clicked);
-      if (menu) {
-        const isOpen = menu.classList.toggle('hidden') === false;
-        clicked.setAttribute('aria-expanded', String(isOpen));
+      // A click on a menu that hover has just opened keeps it open (and pinned
+      // once the pointer leaves) instead of closing it under the cursor.
+      if (clicked.dataset.hoverOpen === 'true') {
+        delete clicked.dataset.hoverOpen;
+        return;
       }
+      setDropdown(clicked, clicked.getAttribute('aria-expanded') !== 'true');
     }
   });
 
@@ -355,6 +418,12 @@ const treatmentLinks = TREATMENTS.map((tr) => ({
     if (event.key !== 'Escape') return;
     for (const btn of dropdownToggles()) {
       if (closeDropdown(btn)) btn.focus();
+    }
+    const menuBtn = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    if (menuBtn && menu && !menu.classList.contains('hidden')) {
+      setMobileMenu(menuBtn, menu, false);
+      menuBtn.focus();
     }
   });
 </script>
