@@ -1430,7 +1430,7 @@ const es: SiteCopy = {
         id: 'alignersRetention',
         question: '¿Y cuando termine? ¿Se pueden volver a mover los dientes?',
         answer:
-          'Los dientes tienden a moverse durante toda la vida, por eso el tratamiento termina con una retención que mantiene el resultado. Es sencilla de llevar y es la diferencia entre una sonrisa alineada unos años y una alineada para siempre.',
+          'Los dientes tienden a moverse durante toda la vida, por eso el tratamiento termina con una retención que mantiene el resultado. Es sencilla de llevar, y llevarla como te indico es lo que mantiene los dientes en su sitio con los años.',
       },
       {
         id: 'whiteningEnamel',
@@ -2755,7 +2755,7 @@ const en: SiteCopy = {
         id: 'alignersRetention',
         question: 'And when I finish? Can the teeth move again?',
         answer:
-          'Teeth tend to move throughout life, which is why treatment ends with retention that holds the result. It is easy to wear, and it is the difference between a smile that stays aligned for a few years and one that stays aligned for good.',
+          'Teeth tend to move throughout life, which is why treatment ends with retention that holds the result. It is easy to wear, and wearing it as I advise is what keeps your teeth in place over the years.',
       },
       {
         id: 'whiteningEnamel',
