@@ -7,5 +7,6 @@ function group(n: number, separator: string): string {
 }
 
 export function formatPrice(amount: number, lang: Lang): string {
-  return lang === 'es' ? `${group(amount, '.')} €` : `€${group(amount, ',')}`;
+  // A non-breaking space, so the euro sign never wraps onto a line of its own.
+  return lang === 'es' ? `${group(amount, '.')}\u00a0€` : `€${group(amount, ',')}`;
 }
