@@ -229,7 +229,6 @@ export interface SiteCopy {
     caseTitles: string[];
     dragHint: string;
     sliderLabel: string;
-    resultsNote: string;
   };
   contact: {
     lead: string;
@@ -1571,7 +1570,6 @@ const es: SiteCopy = {
     ],
     dragHint: 'Toca o arrastra sobre cada foto para comparar',
     sliderLabel: 'Comparar el antes y el después',
-    resultsNote: 'Cada boca es distinta y el resultado depende de cada caso.',
   },
   contact: {
     lead: 'Pide tu cita o cuéntame tu caso. Te atiendo yo misma, sin intermediarios.',
@@ -2971,7 +2969,6 @@ const en: SiteCopy = {
     ],
     dragHint: 'Tap or drag across each photo to compare',
     sliderLabel: 'Compare before and after',
-    resultsNote: 'Every mouth is different, and the result depends on each case.',
   },
   contact: {
     lead: 'Book an appointment or tell me about your case. You’ll be seen by me, with no one in between.',
