@@ -225,7 +225,8 @@ export interface SiteCopy {
     lead: string;
     before: string;
     after: string;
-    caseLabel: string;
+    // One caption per gallery case, in display order. Drafts pending Dr Vila's review.
+    caseTitles: string[];
     dragHint: string;
     sliderLabel: string;
     resultsNote: string;
@@ -1559,7 +1560,16 @@ const es: SiteCopy = {
     lead: 'Casos reales de pacientes que he tratado yo misma. Mueve la barra de cada foto para ver cómo estaba la boca antes y cómo quedó después.',
     before: 'Antes',
     after: 'Después',
-    caseLabel: 'Caso',
+    caseTitles: [
+      'Dentaduras sobre implantes arriba y abajo, que se quitan para limpiarlas',
+      'Rehabilitación de toda la boca',
+      'Dientes fijos sobre 4 implantes arriba y 6 abajo',
+      'Dientes fijos sobre 6 implantes en la arcada de arriba',
+      'Extracción de todos los dientes y dentadura inmediata provisional',
+      'Puente de zirconio sobre 2 implantes',
+      'Un implante con su corona',
+      'Un implante con su corona',
+    ],
     dragHint: 'Toca o arrastra sobre cada foto para comparar',
     sliderLabel: 'Comparar el antes y el después',
     resultsNote: 'Cada boca es distinta y el resultado depende de cada caso.',
@@ -2951,7 +2961,16 @@ const en: SiteCopy = {
     lead: 'Real cases from patients I have treated myself. Slide the bar across each photo to see how the mouth looked before and how it ended up.',
     before: 'Before',
     after: 'After',
-    caseLabel: 'Case',
+    caseTitles: [
+      'Implant-retained dentures, upper and lower, that come out for cleaning',
+      'Full-mouth rehabilitation',
+      'Fixed teeth on 4 implants on top and 6 on the bottom',
+      'Fixed teeth on 6 implants in the upper jaw',
+      'All teeth removed and a temporary immediate denture fitted',
+      'Zirconia bridge on 2 implants',
+      'A single implant with its crown',
+      'A single implant with its crown',
+    ],
     dragHint: 'Tap or drag across each photo to compare',
     sliderLabel: 'Compare before and after',
     resultsNote: 'Every mouth is different, and the result depends on each case.',
