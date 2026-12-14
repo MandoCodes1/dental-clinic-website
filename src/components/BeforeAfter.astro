@@ -50,6 +50,7 @@ const frameRatio = (c: CaseItem) => Math.max(c.before.width / c.before.height, c
             widths={[400, 700, 1000]}
             sizes="(max-width: 640px) 92vw, 512px"
             loading={i < 2 ? 'eager' : 'lazy'}
+            draggable="false"
             class="absolute inset-0 h-full w-full object-contain"
           />
           {/* The before shot sits on top, revealed from the left up to --pos.
@@ -63,6 +64,7 @@ const frameRatio = (c: CaseItem) => Math.max(c.before.width / c.before.height, c
               widths={[400, 700, 1000]}
               sizes="(max-width: 640px) 92vw, 512px"
               loading={i < 2 ? 'eager' : 'lazy'}
+              draggable="false"
               class="h-full w-full object-contain"
             />
           </div>
