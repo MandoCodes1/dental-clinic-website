@@ -1558,7 +1558,7 @@ const es: SiteCopy = {
     },
   },
   gallery: {
-    lead: 'Casos reales tratados en mi consulta. Mueve la barra de cada foto para ver cómo estaba la boca antes y cómo quedó después.',
+    lead: 'Casos reales de pacientes que he tratado yo misma. Mueve la barra de cada foto para ver cómo estaba la boca antes y cómo quedó después.',
     before: 'Antes',
     after: 'Después',
     caseLabel: 'Caso',
@@ -2954,7 +2954,7 @@ const en: SiteCopy = {
     },
   },
   gallery: {
-    lead: 'Real cases treated at my practice. Slide the bar across each photo to see how the mouth looked before and how it ended up.',
+    lead: 'Real cases from patients I have treated myself. Slide the bar across each photo to see how the mouth looked before and how it ended up.',
     before: 'Before',
     after: 'After',
     caseLabel: 'Case',
