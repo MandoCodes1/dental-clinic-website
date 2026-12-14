@@ -228,9 +228,7 @@ export interface SiteCopy {
     caseLabel: string;
     dragHint: string;
     sliderLabel: string;
-    framingNote: string;
-    comingSoonTitle: string;
-    comingSoon: string;
+    resultsNote: string;
   };
   contact: {
     lead: string;
@@ -1562,13 +1560,9 @@ const es: SiteCopy = {
     before: 'Antes',
     after: 'Después',
     caseLabel: 'Caso',
-    dragHint: 'Desliza para ver el antes y el después',
+    dragHint: 'Toca o arrastra sobre cada foto para comparar',
     sliderLabel: 'Comparar el antes y el después',
-    framingNote:
-      'Son fotos de cerca de la boca, que es donde se ve el trabajo: ni la pose ni la luz pueden maquillar el resultado.',
-    comingSoonTitle: 'Iré subiendo más casos',
-    comingSoon:
-      'Poco a poco voy publicando casos nuevos. Mientras tanto, en las reseñas puedes leer lo que cuentan mis pacientes.',
+    resultsNote: 'Cada boca es distinta y el resultado depende de cada caso.',
   },
   contact: {
     lead: 'Pide tu cita o cuéntame tu caso. Te atiendo yo misma, sin intermediarios.',
@@ -2958,12 +2952,9 @@ const en: SiteCopy = {
     before: 'Before',
     after: 'After',
     caseLabel: 'Case',
-    dragHint: 'Slide to see before and after',
+    dragHint: 'Tap or drag across each photo to compare',
     sliderLabel: 'Compare before and after',
-    framingNote:
-      'These are close-ups of the mouth, which is where the work shows: neither the pose nor the lighting can dress up the result.',
-    comingSoonTitle: 'More cases on the way',
-    comingSoon: 'I add new cases little by little. In the meantime, you can read what my patients say in the reviews.',
+    resultsNote: 'Every mouth is different, and the result depends on each case.',
   },
   contact: {
     lead: 'Book an appointment or tell me about your case. You’ll be seen by me, with no one in between.',
