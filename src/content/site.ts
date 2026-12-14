@@ -1563,7 +1563,6 @@ const es: SiteCopy = {
     caseTitles: [
       'Dentaduras sobre implantes arriba y abajo, que se quitan para limpiarlas',
       'Rehabilitación de toda la boca',
-      'Dientes fijos sobre 4 implantes arriba y 6 abajo',
       'Dientes fijos sobre 6 implantes en la arcada de arriba',
       'Extracción de todos los dientes y dentadura inmediata provisional',
       'Puente de zirconio sobre 2 implantes',
@@ -2964,7 +2963,6 @@ const en: SiteCopy = {
     caseTitles: [
       'Implant-retained dentures, upper and lower, that come out for cleaning',
       'Full-mouth rehabilitation',
-      'Fixed teeth on 4 implants on top and 6 on the bottom',
       'Fixed teeth on 6 implants in the upper jaw',
       'All teeth removed and a temporary immediate denture fitted',
       'Zirconia bridge on 2 implants',
