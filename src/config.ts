@@ -57,10 +57,10 @@ const BASE_PRICES = {
   nightGuard: 350,
   zirconiaCrown: 500,
   whitening: 300,
-  // One arch; the two-arch figure is orientative, since the final quote depends
-  // on case complexity and on how many arches actually need moving.
-  aligners: 1500,
-  alignersBothArches: 2500,
+  // Every case goes on Ordoline's Advanced plan (no cap on aligners or
+  // refinements), and the price includes the refinements and the retainers.
+  aligners: 3200,
+  alignersBothArches: 4400,
   periodontics: 70,
   compositeVeneer: 200,
 } as const;
@@ -105,7 +105,7 @@ export const GUIDES = [
     route: 'guideAlignersCost',
     icon: 'tabler:mood-smile',
     published: '2026-11-29',
-    updated: '2026-11-29',
+    updated: '2026-12-15',
   },
 ] as const satisfies readonly { id: string; route: RouteKey; icon: string; published: string; updated: string }[];
 
