@@ -683,7 +683,7 @@ const es: SiteCopy = {
       },
       meta: {
         title: 'Ortodoncia invisible en Málaga - Dra. Eugenia Vila',
-        description: `Ortodoncia invisible con alineadores Ordoline en El Palo, Málaga, desde ${formatPrice(PRICES.aligners, 'es')} por arcada. Plan a medida y controles con la propia doctora.`,
+        description: `Ortodoncia invisible con alineadores Ordoline en El Palo, Málaga. Desde ${formatPrice(PRICES.aligners, 'es')} una arcada y ${formatPrice(PRICES.alignersBothArches, 'es')} las dos, con los retoques y los retenedores incluidos.`,
       },
       title: 'Ortodoncia invisible',
       lead: '¿Dientes torcidos, montados o con huecos? Los alineadores transparentes los colocan en su sitio sin brackets, y casi nadie notará que los llevas.',
@@ -738,7 +738,8 @@ const es: SiteCopy = {
           },
           {
             title: 'Retención',
-            description: 'Una retención sencilla mantiene el resultado, para que los dientes no vuelvan a moverse.',
+            description:
+              'Los retenedores van incluidos en el precio y mantienen el resultado, para que los dientes no vuelvan a moverse.',
           },
         ],
       },
@@ -749,14 +750,18 @@ const es: SiteCopy = {
       priceGroup: {
         title: 'Precios de ortodoncia invisible',
         items: [
-          { id: 'aligners', label: 'Alineadores Ordoline, una arcada' },
+          {
+            id: 'aligners',
+            label: 'Alineadores Ordoline, una arcada',
+            note: 'Cuando la otra arcada ya está bien colocada y la mordida encaja',
+          },
           {
             id: 'alignersBothArches',
             label: 'Alineadores Ordoline, las dos arcadas',
-            note: 'Cifra orientativa: muchos casos necesitan mover arriba y abajo para que la mordida acabe encajando',
+            note: 'Lo que recomiendo en la mayoría de los casos, porque los dientes de arriba y los de abajo tienen que encajar al morder',
           },
         ],
-        note: 'El precio final depende de la complejidad del caso y del número de arcadas. Después de la valoración y de ver la simulación 3D recibes la cifra cerrada por escrito.',
+        note: 'El precio incluye todos los alineadores que necesite tu caso, los retoques si hacen falta, los controles conmigo y los retenedores al terminar. La primera valoración es gratuita y, después de ver la simulación 3D, recibes el presupuesto cerrado por escrito.',
       },
       cta: {
         title: '¿Quieres saber si los alineadores son para ti?',
@@ -1118,23 +1123,24 @@ const es: SiteCopy = {
       },
       meta: {
         title: '¿Cuánto cuesta la ortodoncia invisible en Málaga? - Dra. Eugenia Vila',
-        description: `Ortodoncia invisible en Málaga: alineadores Ordoline desde ${formatPrice(PRICES.aligners, 'es')} una arcada y, de forma orientativa, desde ${formatPrice(PRICES.alignersBothArches, 'es')} las dos. Cómo funciona y cuánto dura.`,
+        description: `Ortodoncia invisible en Málaga: alineadores Ordoline desde ${formatPrice(PRICES.aligners, 'es')} una arcada y ${formatPrice(PRICES.alignersBothArches, 'es')} las dos, con los retoques y los retenedores incluidos. Cómo funciona y cuánto dura.`,
       },
       title: '¿Cuánto cuesta la ortodoncia invisible en Málaga?',
-      lead: `En mi consulta de El Palo, la ortodoncia invisible con alineadores Ordoline cuesta desde ${formatPrice(PRICES.aligners, 'es')} si hay que mover una sola arcada y, de forma orientativa, desde ${formatPrice(PRICES.alignersBothArches, 'es')} si hay que mover las dos. Aquí te explico de qué depende la cifra final y qué conviene preguntar en cualquier clínica antes de empezar.`,
+      lead: `En mi consulta de El Palo, la ortodoncia invisible con alineadores Ordoline cuesta desde ${formatPrice(PRICES.aligners, 'es')} si hay que mover una sola arcada y desde ${formatPrice(PRICES.alignersBothArches, 'es')} si hay que mover las dos, con los retoques y los retenedores incluidos. Aquí te explico qué incluye ese precio, por qué suelo recomendar las dos arcadas y qué conviene preguntar en cualquier clínica antes de empezar.`,
       sections: [
         {
           title: 'Una arcada o las dos',
           body: [
-            `La arcada es cada una de las dos filas de dientes, la de arriba y la de abajo. Si solo hay que corregir una, el tratamiento cuesta desde ${formatPrice(PRICES.aligners, 'es')}. Si hay que mover las dos, la cifra orientativa parte de ${formatPrice(PRICES.alignersBothArches, 'es')}.`,
-            'Muchos casos acaban necesitando las dos, aunque lo que molesta se vea solo arriba, porque los dientes de arriba y los de abajo tienen que encajar al morder. En la valoración te digo cuál es tu caso.',
+            `La arcada es cada una de las dos filas de dientes, la de arriba y la de abajo. Si solo hay que corregir una, el tratamiento cuesta desde ${formatPrice(PRICES.aligners, 'es')}. Si hay que mover las dos, desde ${formatPrice(PRICES.alignersBothArches, 'es')}.`,
+            'En la mayoría de los casos recomiendo tratar las dos. Los dientes de arriba y los de abajo tienen que encajar al morder, y si solo se mueve una fila, la mordida puede acabar sin encajar bien. Además, lo que se nota arriba suele tener su parte abajo, aunque se vea menos.',
+            'Una sola arcada tiene sentido cuando la otra ya está bien colocada y la mordida encaja, por ejemplo si unos pocos dientes se han movido años después de una ortodoncia antigua. En la valoración te digo cuál es tu caso.',
           ],
         },
         {
-          title: 'De qué depende el precio final',
+          title: 'Qué incluye el precio',
           body: [
-            'Sobre todo de cuánto hay que mover. Cerrar un pequeño hueco o recolocar unos dientes que se han movido años después de una ortodoncia antigua necesita menos juegos de alineadores que corregir un apiñamiento marcado. Cuanto más hay que mover, más juegos y más meses de tratamiento.',
-            'Por eso no doy una cifra cerrada sin ver tu boca. Después de la valoración y de la simulación 3D recibes el presupuesto por escrito, y ese es el precio que pagas.',
+            'Trabajo con el plan más completo de Ordoline, el que no limita el número de alineadores ni de retoques. Los retoques son juegos nuevos que se hacen a mitad de tratamiento cuando algún diente va más lento de lo previsto, y es habitual necesitar alguno.',
+            'Por eso el precio incluye todos los alineadores y retoques que necesite tu caso, siempre que los lleves las horas indicadas, además de los controles conmigo y los retenedores al terminar. Después de la valoración y de la simulación 3D recibes el presupuesto cerrado por escrito, y ese es el precio que pagas.',
           ],
         },
         {
@@ -1142,7 +1148,7 @@ const es: SiteCopy = {
           body: [
             'La primera valoración es gratuita. Te exploro, escucho qué te gustaría corregir y te explico si los alineadores encajan en tu caso.',
             'Antes de empezar ves en una simulación 3D cómo se moverán tus dientes y cómo está previsto que quede tu sonrisa, de modo que decides con la información delante y no a ciegas.',
-            'Durante el tratamiento los controles los hago yo misma, no un auxiliar. Compruebo que los dientes avanzan según lo previsto y corrijo a tiempo si algo se desvía. Al terminar, una retención mantiene los dientes en su sitio.',
+            'Durante el tratamiento los controles los hago yo misma, no un auxiliar. Compruebo que los dientes avanzan según lo previsto y corrijo a tiempo si algo se desvía. Al terminar, los retenedores mantienen los dientes en su sitio.',
             'Si te viene mejor, el pago se puede fraccionar a lo largo del tratamiento. Lo concretamos en la consulta.',
           ],
         },
@@ -1163,7 +1169,7 @@ const es: SiteCopy = {
           title: 'Qué preguntar antes de decidir',
           body: [
             '¿Quién planifica el tratamiento y quién hace los controles?',
-            '¿El presupuesto es cerrado y por escrito? ¿Incluye las dos arcadas o solo una? Muchas diferencias de precio entre clínicas vienen de comparar una arcada con dos.',
+            '¿El presupuesto es cerrado y por escrito? ¿Incluye las dos arcadas o solo una? ¿Incluye los retoques y los retenedores? Muchas diferencias de precio entre clínicas vienen de comparar presupuestos que no incluyen lo mismo.',
             '¿Verás la simulación 3D antes de empezar el tratamiento? ¿Qué pasa al terminar, y qué retención vas a llevar?',
           ],
         },
@@ -1432,7 +1438,7 @@ const es: SiteCopy = {
       {
         id: 'aligners',
         question: '¿Cómo funcionan los alineadores y cuánto cuestan?',
-        answer: `Trabajo con alineadores Ordoline. Una arcada cuesta desde ${formatPrice(PRICES.aligners, 'es')} y las dos, de forma orientativa, desde ${formatPrice(PRICES.alignersBothArches, 'es')}. El precio final depende de la complejidad del caso y del número de arcadas; tras la valoración te doy la cifra cerrada.`,
+        answer: `Trabajo con alineadores Ordoline. Una arcada cuesta desde ${formatPrice(PRICES.aligners, 'es')} y las dos, desde ${formatPrice(PRICES.alignersBothArches, 'es')}, con los retoques, los controles y los retenedores incluidos. En la mayoría de los casos recomiendo las dos arcadas para que la mordida encaje. Tras la valoración te doy la cifra cerrada por escrito.`,
       },
       {
         id: 'payment',
@@ -1510,7 +1516,7 @@ const es: SiteCopy = {
         id: 'alignersRetention',
         question: '¿Y cuando termine? ¿Se pueden volver a mover los dientes?',
         answer:
-          'Los dientes tienden a moverse durante toda la vida, por eso el tratamiento termina con una retención que mantiene el resultado. Es sencilla de llevar, y llevarla como te indico es lo que mantiene los dientes en su sitio con los años.',
+          'Los dientes tienden a moverse durante toda la vida, por eso el tratamiento termina con una retención que mantiene el resultado. Los retenedores van incluidos en el precio. Son sencillos de llevar, y llevarlos como te indico es lo que mantiene los dientes en su sitio con los años.',
       },
       {
         id: 'whiteningEnamel',
@@ -2084,7 +2090,7 @@ const en: SiteCopy = {
       },
       meta: {
         title: 'Invisible orthodontics in Málaga - Dr Eugenia Vila',
-        description: `Invisible orthodontics with Ordoline aligners in El Palo, Málaga, from ${formatPrice(PRICES.aligners, 'en')} per arch. A tailored plan and check-ups with the doctor herself.`,
+        description: `Invisible orthodontics with Ordoline aligners in El Palo, Málaga. From ${formatPrice(PRICES.aligners, 'en')} for one arch and ${formatPrice(PRICES.alignersBothArches, 'en')} for both, with refinements and retainers included.`,
       },
       title: 'Invisible orthodontics',
       lead: 'Crooked, crowded or gappy teeth? Clear aligners move them into place without braces, and hardly anyone will notice you are wearing them.',
@@ -2138,7 +2144,8 @@ const en: SiteCopy = {
           },
           {
             title: 'Retention',
-            description: 'Simple retention keeps the result, so your teeth do not drift back again.',
+            description:
+              'The retainers are included in the price and hold the result, so your teeth do not drift back again.',
           },
         ],
       },
@@ -2149,14 +2156,18 @@ const en: SiteCopy = {
       priceGroup: {
         title: 'Invisible orthodontics prices',
         items: [
-          { id: 'aligners', label: 'Ordoline clear aligners, one arch' },
+          {
+            id: 'aligners',
+            label: 'Ordoline clear aligners, one arch',
+            note: 'When the other arch is already straight and the bite meets properly',
+          },
           {
             id: 'alignersBothArches',
             label: 'Ordoline clear aligners, both arches',
-            note: 'A guide figure: many cases need the upper and lower teeth moving together so the bite ends up meeting properly',
+            note: 'What I recommend in most cases, because the upper and lower teeth have to meet when you bite',
           },
         ],
-        note: 'The final price depends on case complexity and on the number of arches. After your assessment and the 3D simulation you receive the fixed figure in writing.',
+        note: 'The price includes every aligner your case needs, refinements if they are needed, your check-ups with me and the retainers at the end. The first assessment is free, and once you have seen the 3D simulation you receive a fixed quote in writing.',
       },
       cta: {
         title: 'Want to know if aligners are right for you?',
@@ -2521,23 +2532,24 @@ const en: SiteCopy = {
       },
       meta: {
         title: 'How much do clear aligners cost in Málaga? - Dr Eugenia Vila',
-        description: `Clear aligner prices in Málaga: Ordoline aligners from ${formatPrice(PRICES.aligners, 'en')} for one arch and, as a guide, from ${formatPrice(PRICES.alignersBothArches, 'en')} for both. How it works, how long it takes and what to ask.`,
+        description: `Clear aligner prices in Málaga: Ordoline aligners from ${formatPrice(PRICES.aligners, 'en')} for one arch and ${formatPrice(PRICES.alignersBothArches, 'en')} for both, with refinements and retainers included. How it works and how long it takes.`,
       },
       title: 'How much do clear aligners cost in Málaga?',
-      lead: `At my practice in El Palo, invisible orthodontics with Ordoline clear aligners starts from ${formatPrice(PRICES.aligners, 'en')} when only one arch needs moving and, as a guide, from ${formatPrice(PRICES.alignersBothArches, 'en')} when both do. Below I explain what the final figure depends on and what to ask at any clinic before you start.`,
+      lead: `At my practice in El Palo, invisible orthodontics with Ordoline clear aligners starts from ${formatPrice(PRICES.aligners, 'en')} when only one arch needs moving and from ${formatPrice(PRICES.alignersBothArches, 'en')} when both do, with refinements and retainers included. Below I explain what that price covers, why I usually recommend treating both arches and what to ask at any clinic before you start.`,
       sections: [
         {
           title: 'One arch or both',
           body: [
-            `An arch is one row of teeth, upper or lower. If only one needs correcting, treatment starts from ${formatPrice(PRICES.aligners, 'en')}. If both need moving, the guide figure starts from ${formatPrice(PRICES.alignersBothArches, 'en')}.`,
-            'Many cases end up needing both, even when what bothers you is only visible at the top, because your upper and lower teeth have to meet properly when you bite. I tell you which applies to you at the assessment.',
+            `An arch is one row of teeth, upper or lower. If only one needs correcting, treatment starts from ${formatPrice(PRICES.aligners, 'en')}. If both need moving, it starts from ${formatPrice(PRICES.alignersBothArches, 'en')}.`,
+            'In most cases I recommend treating both. Your upper and lower teeth have to meet when you bite, and if only one row moves, the bite can end up not meeting properly. What shows at the top also usually has a counterpart at the bottom, even if it is less visible.',
+            'A single arch makes sense when the other one is already straight and the bite meets properly, for example when a few teeth have shifted years after an old brace. I tell you which applies to you at the assessment.',
           ],
         },
         {
-          title: 'What the final price depends on',
+          title: 'What the price includes',
           body: [
-            'Mostly on how much movement is needed. Closing a small gap, or realigning teeth that have shifted years after an old brace, takes fewer sets of aligners than correcting marked crowding. The more movement is needed, the more sets and the more months of treatment.',
-            'That is why I do not give a fixed figure without seeing your mouth. After the assessment and the 3D simulation you receive a written quote, and that is the price you pay.',
+            'I work with the most complete Ordoline plan, the one with no limit on the number of aligners or refinements. Refinements are new sets made partway through treatment when a tooth moves more slowly than planned, and needing at least one is common.',
+            'So the price includes every aligner and refinement your case needs, as long as you wear them for the hours I tell you, plus your check-ups with me and the retainers at the end. After the assessment and the 3D simulation you receive a fixed quote in writing, and that is the price you pay.',
           ],
         },
         {
@@ -2545,7 +2557,7 @@ const en: SiteCopy = {
           body: [
             'The first assessment is free. I examine you, listen to what you would like to change and tell you whether aligners suit your case.',
             'Before you start, a 3D simulation shows how your teeth will move and how your smile is planned to look, so you decide with the information in front of you.',
-            'I do every check-up myself, not an assistant. I make sure your teeth are moving as planned and correct course early if something drifts. When treatment ends, a retainer keeps your teeth in place.',
+            'I do every check-up myself, not an assistant. I make sure your teeth are moving as planned and correct course early if something drifts. When treatment ends, the retainers keep your teeth in place.',
             'If it suits you better, payment can be spread over the course of treatment. We agree the details at the practice.',
           ],
         },
@@ -2566,7 +2578,7 @@ const en: SiteCopy = {
           title: 'What to ask before you decide',
           body: [
             'Who plans the treatment and who does the check-ups?',
-            'Is the quote fixed and in writing? Does it cover both arches or only one? Many price differences between clinics come from comparing one arch with two.',
+            'Is the quote fixed and in writing? Does it cover both arches or only one? Does it include refinements and retainers? Many price differences between clinics come from comparing quotes that do not include the same things.',
             'Will you see the 3D simulation before treatment starts? What happens when it ends, and which retainer will you wear?',
           ],
         },
@@ -2835,7 +2847,7 @@ const en: SiteCopy = {
       {
         id: 'aligners',
         question: 'How do aligners work and what do they cost?',
-        answer: `I work with Ordoline aligners. One arch costs from ${formatPrice(PRICES.aligners, 'en')}, and both arches from ${formatPrice(PRICES.alignersBothArches, 'en')} as a guide figure. The final price depends on case complexity and on the number of arches; after your assessment I give you the fixed figure.`,
+        answer: `I work with Ordoline aligners. One arch costs from ${formatPrice(PRICES.aligners, 'en')} and both arches from ${formatPrice(PRICES.alignersBothArches, 'en')}, with refinements, check-ups and retainers included. In most cases I recommend both arches so the bite meets properly. After your assessment I give you the fixed figure in writing.`,
       },
       {
         id: 'payment',
@@ -2913,7 +2925,7 @@ const en: SiteCopy = {
         id: 'alignersRetention',
         question: 'And when I finish? Can the teeth move again?',
         answer:
-          'Teeth tend to move throughout life, which is why treatment ends with retention that holds the result. It is easy to wear, and wearing it as I advise is what keeps your teeth in place over the years.',
+          'Teeth tend to move throughout life, which is why treatment ends with retention that holds the result. The retainers are included in the price. They are easy to wear, and wearing them as I advise is what keeps your teeth in place over the years.',
       },
       {
         id: 'whiteningEnamel',
