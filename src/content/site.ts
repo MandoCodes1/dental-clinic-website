@@ -759,7 +759,7 @@ const es: SiteCopy = {
             note: 'Lo que recomiendo en la mayoría de los casos, porque los dientes de arriba y los de abajo tienen que encajar al morder',
           },
         ],
-        note: 'El precio incluye todos los alineadores que necesite tu caso, los retoques si hacen falta, los controles conmigo y los retenedores al terminar. La primera valoración es gratuita y, después de ver la simulación 3D, recibes el presupuesto cerrado por escrito.',
+        note: `El precio incluye todos los alineadores que necesite tu caso, los retoques si hacen falta, los controles conmigo y los retenedores al terminar. La primera valoración es gratuita. La simulación 3D de tu tratamiento cuesta ${formatPrice(PRICES.alignerSimulation, 'es')} y, si sigues adelante, se descuenta del precio. Con ella delante recibes el presupuesto cerrado por escrito.`,
       },
       cta: {
         title: '¿Quieres saber si los alineadores son para ti?',
@@ -1145,7 +1145,7 @@ const es: SiteCopy = {
           title: 'Cómo es el proceso',
           body: [
             'La primera valoración es gratuita. Te exploro, escucho qué te gustaría corregir y te explico si los alineadores encajan en tu caso.',
-            'Antes de empezar ves en una simulación 3D cómo se moverán tus dientes y cómo está previsto que quede tu sonrisa, de modo que decides con la información delante y no a ciegas.',
+            `Antes de empezar ves en una simulación 3D cómo se moverán tus dientes y cómo está previsto que quede tu sonrisa, de modo que decides con la información delante y no a ciegas. El laboratorio la prepara para tu caso y cuesta ${formatPrice(PRICES.alignerSimulation, 'es')}, que se descuenta del precio si sigues adelante con el tratamiento.`,
             'Durante el tratamiento los controles los hago yo misma, no un auxiliar. Compruebo que los dientes avanzan según lo previsto y corrijo a tiempo si algo se desvía. Al terminar, los retenedores mantienen los dientes en su sitio.',
             'Si te viene mejor, el pago se puede fraccionar a lo largo del tratamiento. Lo concretamos en la consulta.',
           ],
@@ -2168,7 +2168,7 @@ const en: SiteCopy = {
             note: 'What I recommend in most cases, because the upper and lower teeth have to meet when you bite',
           },
         ],
-        note: 'The price includes every aligner your case needs, refinements if they are needed, your check-ups with me and the retainers at the end. The first assessment is free, and once you have seen the 3D simulation you receive a fixed quote in writing.',
+        note: `The price includes every aligner your case needs, refinements if they are needed, your check-ups with me and the retainers at the end. The first assessment is free. The 3D simulation of your treatment costs ${formatPrice(PRICES.alignerSimulation, 'en')}, and if you go ahead it is deducted from the price. With it in front of you, you receive a fixed quote in writing.`,
       },
       cta: {
         title: 'Want to know if aligners are right for you?',
@@ -2557,7 +2557,7 @@ const en: SiteCopy = {
           title: 'How the process works',
           body: [
             'The first assessment is free. I examine you, listen to what you would like to change and tell you whether aligners suit your case.',
-            'Before you start, a 3D simulation shows how your teeth will move and how your smile is planned to look, so you decide with the information in front of you.',
+            `Before you start, a 3D simulation shows how your teeth will move and how your smile is planned to look, so you decide with the information in front of you. The lab prepares it for your case and it costs ${formatPrice(PRICES.alignerSimulation, 'en')}, which is deducted from the price if you go ahead with treatment.`,
             'I do every check-up myself, not an assistant. I make sure your teeth are moving as planned and correct course early if something drifts. When treatment ends, the retainers keep your teeth in place.',
             'If it suits you better, payment can be spread over the course of treatment. We agree the details at the practice.',
           ],
