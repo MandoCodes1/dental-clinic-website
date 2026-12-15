@@ -476,7 +476,7 @@ const es: SiteCopy = {
       },
       meta: {
         title: 'Implantes dentales en Málaga - Dra. Eugenia Vila',
-        description: `Implantes dentales Klockner o Alpha-Bio en El Palo, Málaga, desde ${formatPrice(PRICES.implantOnly, 'es')} más ${formatPrice(PRICES.zirconiaCrown, 'es')} la corona de zirconio. ${CLINIC.years} años de experiencia en implantología y presupuesto cerrado por escrito.`,
+        description: `Implantes dentales Klockner o Alpha-Bio en El Palo, Málaga. Implante con corona de zirconio desde ${formatPrice(PRICES.implantCrown, 'es')}, con el pilar original incluido. ${CLINIC.years} años de experiencia en implantología y presupuesto cerrado por escrito.`,
       },
       title: 'Implantes dentales',
       lead: '¿Te falta un diente, o varios, y ya no comes ni sonríes tranquilo? Un implante lo sustituye de raíz: fijo, natural y pensado para durar muchos años.',
@@ -549,13 +549,18 @@ const es: SiteCopy = {
         title: 'Precios de implantes',
         items: [
           {
+            id: 'implantCrown',
+            label: 'Implante con corona de zirconio',
+            note: 'El tratamiento completo. Incluye el implante Klockner o Alpha-Bio, el pilar original de la marca, la corona de zirconio y las revisiones del primer mes y de los tres meses',
+          },
+          {
             id: 'implantOnly',
-            label: 'Implante dental',
-            note: 'La colocación del implante, la raíz artificial sobre la que irá la corona. Si de momento solo quieres esta parte, puedes contratarla por separado',
+            label: 'Solo el implante',
+            note: 'La colocación del implante, la raíz artificial sobre la que irá la corona, si de momento solo quieres esta parte',
           },
           {
             id: 'zirconiaCrown',
-            label: 'Corona de zirconio sobre el implante',
+            label: 'Solo la corona sobre el implante',
             note: 'El diente visible que se fija sobre el implante, con su pilar original incluido',
           },
           {
@@ -568,7 +573,7 @@ const es: SiteCopy = {
             note: 'Para poder colocar implantes en las muelas de arriba cuando falta altura de hueso. Solo si tu caso lo necesita, y con precio cerrado tras la primera valoración',
           },
         ],
-        note: `Implante y corona de zirconio juntos: desde ${formatPrice(PRICES.implantCrown, 'es')}, con la corona incluida y con el pilar original de la marca dentro de esa cifra, no facturado aparte. Si prefieres contratar solo la parte quirúrgica, la colocación del implante tiene su propio precio. El injerto y la elevación de seno se hacen solo si tu caso los necesita: el injerto tiene precio de partida y la elevación de seno te la presupuesto a medida, por escrito y antes de empezar. El TAC 3D (CBCT) se realiza en un centro radiológico externo y lo valoro yo personalmente; esa valoración está incluida en tu plan.`,
+        note: 'La primera valoración es gratuita y sales con un presupuesto cerrado por escrito. El TAC 3D (CBCT) se hace en un centro radiológico cercano. Lo pagas allí, lo valoro yo personalmente y, si sigues adelante con el tratamiento, se descuenta del presupuesto. El injerto y la elevación de seno se suman solo si tu caso los necesita, igual que el diente provisional durante la cicatrización si lo quieres, y siempre dentro del presupuesto cerrado antes de empezar. Después de las revisiones incluidas, el mantenimiento del implante es una visita de higiene cada seis meses, que se cobra aparte.',
       },
       cta: {
         title: '¿Te faltan dientes? Recupera una sonrisa completa, con dientes fijos.',
@@ -1052,7 +1057,7 @@ const es: SiteCopy = {
       },
       meta: {
         title: '¿Cuánto cuesta un implante dental en Málaga? - Dra. Eugenia Vila',
-        description: `Precio de un implante dental en Málaga: desde ${formatPrice(PRICES.implantOnly, 'es')} el implante y ${formatPrice(PRICES.zirconiaCrown, 'es')} la corona de zirconio. Qué incluye, de qué depende y qué preguntar antes de decidir.`,
+        description: `Precio de un implante dental en Málaga. Desde ${formatPrice(PRICES.implantCrown, 'es')} con la corona de zirconio y el pilar incluidos. Qué incluye, de qué depende y qué preguntar antes de decidir.`,
       },
       title: '¿Cuánto cuesta un implante dental en Málaga?',
       lead: `Un implante con su corona cuesta desde ${formatPrice(PRICES.implantCrown, 'es')} en mi consulta de El Palo. Más abajo te explico cómo se reparte esa cifra, qué la hace subir en algunos casos y qué deberías preguntar en cualquier clínica antes de decidirte.`,
@@ -1091,6 +1096,7 @@ const es: SiteCopy = {
         {
           title: 'Qué preguntar antes de decidir',
           body: [
+            '¿El precio incluye el pilar y la corona? Pide que el presupuesto lo diga por escrito, junto con la marca del pilar.',
             '¿Qué marca de implante se va a usar y qué aditamentos lleva la prótesis? En mi consulta trabajo con Klockner o con Alpha-Bio, según lo que pida tu caso, y siempre con componentes originales de la marca que se haya colocado, nunca aditamentos compatibles: el ajuste es exacto y el implante queda protegido a largo plazo.',
             '¿Quién planifica y quién coloca el implante, y verás a esa misma persona en las revisiones?',
             '¿El presupuesto es cerrado y por escrito antes de empezar? El precio acordado debería ser el que pagas al terminar.',
@@ -1866,7 +1872,7 @@ const en: SiteCopy = {
       },
       meta: {
         title: 'Dental implants in Málaga - Dr Eugenia Vila',
-        description: `Klockner or Alpha-Bio dental implants in El Palo, Málaga, from ${formatPrice(PRICES.implantOnly, 'en')} plus ${formatPrice(PRICES.zirconiaCrown, 'en')} for the zirconia crown. ${CLINIC.years} years of implantology experience and a fixed written quote.`,
+        description: `Klockner or Alpha-Bio dental implants in El Palo, Málaga. Implant with zirconia crown from ${formatPrice(PRICES.implantCrown, 'en')}, original abutment included. ${CLINIC.years} years of implantology experience and a fixed written quote.`,
       },
       title: 'Dental implants',
       lead: 'Missing a tooth, or several, and no longer eating or smiling with ease? An implant replaces it from the root: fixed, natural and made to last for many years.',
@@ -1944,13 +1950,18 @@ const en: SiteCopy = {
         title: 'Implant prices',
         items: [
           {
+            id: 'implantCrown',
+            label: 'Implant with zirconia crown',
+            note: 'The complete treatment. Includes the Klockner or Alpha-Bio implant, the brand’s original abutment, the zirconia crown and the one-month and three-month check-ups',
+          },
+          {
             id: 'implantOnly',
-            label: 'Dental implant',
-            note: 'Placement of the implant, the artificial root the crown will sit on. If you only want this part for now, you can book it separately',
+            label: 'Implant only',
+            note: 'Placement of the implant, the artificial root the crown will sit on, if you only want this part for now',
           },
           {
             id: 'zirconiaCrown',
-            label: 'Zirconia crown on the implant',
+            label: 'Crown on the implant only',
             note: 'The visible tooth fixed onto the implant, with its original abutment included',
           },
           {
@@ -1963,7 +1974,7 @@ const en: SiteCopy = {
             note: 'So implants can be placed in the upper back teeth where bone height is lacking. Only if your case needs it, and priced for you after the first assessment',
           },
         ],
-        note: `Implant and zirconia crown together: from ${formatPrice(PRICES.implantCrown, 'en')}, crown included, and with the brand’s original abutment included in that figure rather than billed separately. If you would rather book only the surgical part, implant placement has its own price. A graft or a sinus lift is carried out only if your case needs it: the graft has a starting price, and the sinus lift is quoted for you in writing before we start. The 3D scan (CBCT) is taken at an external radiology centre and I assess it personally; that assessment is included in your plan.`,
+        note: 'The first assessment is free and you leave with a fixed, written quote. The 3D scan (CBCT) is taken at a nearby radiology centre. You pay for it there, I assess it personally, and if you go ahead with treatment it is deducted from the quote. A graft or a sinus lift is added only if your case needs it, as is a temporary tooth during healing if you want one, and always within the fixed quote before we start. After the included check-ups, implant maintenance is a hygiene visit every six months, charged separately.',
       },
       cta: {
         title: 'Missing teeth? Get your full smile back, fixed in place.',
@@ -2449,7 +2460,7 @@ const en: SiteCopy = {
       },
       meta: {
         title: 'How much does a dental implant cost in Málaga? - Dr Eugenia Vila',
-        description: `Dental implant prices in Málaga: from ${formatPrice(PRICES.implantOnly, 'en')} for the implant and ${formatPrice(PRICES.zirconiaCrown, 'en')} for the zirconia crown. What is included, what changes the price and what to ask before deciding.`,
+        description: `Dental implant prices in Málaga. From ${formatPrice(PRICES.implantCrown, 'en')} with the zirconia crown and abutment included. What is included, what changes the price and what to ask before deciding.`,
       },
       title: 'How much does a dental implant cost in Málaga?',
       lead: `An implant with its crown starts from ${formatPrice(PRICES.implantCrown, 'en')} at my practice in El Palo. Below I explain how that figure breaks down, what pushes it up in some cases, and what you should ask at any clinic before deciding.`,
@@ -2488,6 +2499,7 @@ const en: SiteCopy = {
         {
           title: 'What to ask before deciding',
           body: [
+            'Does the price include the abutment and the crown? Ask for the quote to say so in writing, along with the brand of the abutment.',
             'Which implant brand will be used, and what components will the prosthesis carry? At my practice I work with Klockner or Alpha-Bio, whichever suits your case, and always with original components from the brand that was placed, never compatible copies: the fit is exact and the implant stays protected long term.',
             'Who plans and who places the implant, and will you see that same person at your check-ups?',
             'Is the quote fixed and in writing before starting? The price agreed should be the price you pay at the end.',
