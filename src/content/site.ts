@@ -225,12 +225,10 @@ export interface SiteCopy {
     lead: string;
     before: string;
     after: string;
-    caseLabel: string;
+    // One caption per gallery case, in display order. Drafts pending Dr Vila's review.
+    caseTitles: string[];
     dragHint: string;
     sliderLabel: string;
-    framingNote: string;
-    comingSoonTitle: string;
-    comingSoon: string;
   };
   contact: {
     lead: string;
@@ -1573,14 +1571,17 @@ const es: SiteCopy = {
     lead: 'Casos reales de pacientes que he tratado yo misma. Mueve la barra de cada foto para ver cómo estaba la boca antes y cómo quedó después.',
     before: 'Antes',
     after: 'Después',
-    caseLabel: 'Caso',
-    dragHint: 'Desliza para ver el antes y el después',
+    caseTitles: [
+      'Dentaduras sobre implantes arriba y abajo, que se quitan para limpiarlas',
+      'Rehabilitación de toda la boca',
+      'Dientes fijos sobre 6 implantes en la arcada de arriba',
+      'Extracción de todos los dientes y dentadura inmediata provisional',
+      'Puente de zirconio sobre 2 implantes',
+      'Un implante con su corona',
+      'Un implante con su corona',
+    ],
+    dragHint: 'Toca o arrastra sobre cada foto para comparar',
     sliderLabel: 'Comparar el antes y el después',
-    framingNote:
-      'Son fotos de cerca de la boca, que es donde se ve el trabajo: ni la pose ni la luz pueden maquillar el resultado.',
-    comingSoonTitle: 'Iré subiendo más casos',
-    comingSoon:
-      'Poco a poco voy publicando casos nuevos. Mientras tanto, en las reseñas puedes leer lo que cuentan mis pacientes.',
   },
   contact: {
     lead: 'Pide tu cita o cuéntame tu caso. Te atiendo yo misma, sin intermediarios.',
@@ -2981,13 +2982,17 @@ const en: SiteCopy = {
     lead: 'Real cases from patients I have treated myself. Slide the bar across each photo to see how the mouth looked before and how it ended up.',
     before: 'Before',
     after: 'After',
-    caseLabel: 'Case',
-    dragHint: 'Slide to see before and after',
+    caseTitles: [
+      'Implant-retained dentures, upper and lower, that come out for cleaning',
+      'Full-mouth rehabilitation',
+      'Fixed teeth on 6 implants in the upper jaw',
+      'All teeth removed and a temporary immediate denture fitted',
+      'Zirconia bridge on 2 implants',
+      'A single implant with its crown',
+      'A single implant with its crown',
+    ],
+    dragHint: 'Tap or drag across each photo to compare',
     sliderLabel: 'Compare before and after',
-    framingNote:
-      'These are close-ups of the mouth, which is where the work shows: neither the pose nor the lighting can dress up the result.',
-    comingSoonTitle: 'More cases on the way',
-    comingSoon: 'I add new cases little by little. In the meantime, you can read what my patients say in the reviews.',
   },
   contact: {
     lead: 'Book an appointment or tell me about your case. You’ll be seen by me, with no one in between.',

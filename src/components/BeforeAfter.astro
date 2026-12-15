@@ -6,42 +6,51 @@ import type { ImageMetadata } from 'astro';
 // so the comparison is like for like: a wider or better-lit "after" cannot
 // flatter the result the way a side-by-side pair can.
 //
-// The frame takes the aspect ratio of the wider photo in the pair and the
-// images are contained rather than cropped, so nothing gets cut off the sides:
-// on a mouth shot the corners of the lips are the reference the eye needs.
+// The photos in a pair are expected to be cropped to the same frame with the
+// teeth at the same scale. The frame still takes the wider photo's ratio and
+// the images are contained, so a pair that is not matched shows blank margins
+// instead of being silently cut.
+//
+// `start` sets where the divider sits on load, for cases whose change is off
+// centre (a single missing tooth near the edge would otherwise be hidden).
 interface CaseItem {
   before: ImageMetadata;
   after: ImageMetadata;
   title: string;
+  start?: number;
 }
 interface Props {
   cases: CaseItem[];
   beforeLabel: string;
   afterLabel: string;
-  dragHint: string;
   sliderLabel: string;
 }
-const { cases, beforeLabel, afterLabel, dragHint, sliderLabel } = Astro.props;
+const { cases, beforeLabel, afterLabel, sliderLabel } = Astro.props;
+const valueText = (pos: number) => `${beforeLabel} ${pos}%, ${afterLabel} ${100 - pos}%`;
 
 const frameRatio = (c: CaseItem) => Math.max(c.before.width / c.before.height, c.after.width / c.after.height);
 ---
 
 <div class="grid gap-6 sm:grid-cols-2">
   {
-    cases.map((c) => (
+    cases.map((c, i) => (
       <figure class="card overflow-hidden p-0 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-brand-blue">
         {/* The range input that drives the slider is transparent, so its own focus
             ring never shows; the figure draws it instead, outside its own clipping. */}
         <div
-          class="relative select-none overflow-hidden bg-brand-light"
+          class="relative cursor-ew-resize touch-pan-y select-none overflow-hidden bg-brand-light"
           data-compare
-          style={`--pos: 50%; aspect-ratio: ${frameRatio(c).toFixed(3)}`}
+          data-before-label={beforeLabel}
+          data-after-label={afterLabel}
+          style={`--pos: ${c.start ?? 50}%; aspect-ratio: ${frameRatio(c).toFixed(3)}`}
         >
           <Image
             src={c.after}
             alt={`${afterLabel}: ${c.title}`}
             widths={[400, 700, 1000]}
-            sizes="(max-width: 640px) 92vw, 460px"
+            sizes="(max-width: 640px) 92vw, 512px"
+            loading={i < 2 ? 'eager' : 'lazy'}
+            draggable="false"
             class="absolute inset-0 h-full w-full object-contain"
           />
           {/* The before shot sits on top, revealed from the left up to --pos.
@@ -53,7 +62,9 @@ const frameRatio = (c: CaseItem) => Math.max(c.before.width / c.before.height, c
               src={c.before}
               alt={`${beforeLabel}: ${c.title}`}
               widths={[400, 700, 1000]}
-              sizes="(max-width: 640px) 92vw, 460px"
+              sizes="(max-width: 640px) 92vw, 512px"
+              loading={i < 2 ? 'eager' : 'lazy'}
+              draggable="false"
               class="h-full w-full object-contain"
             />
           </div>
@@ -76,33 +87,69 @@ const frameRatio = (c: CaseItem) => Math.max(c.before.width / c.before.height, c
             </svg>
           </span>
 
-          {/* The range input is the control: pointer drag and arrow keys both work. */}
+          {/* The range input is the keyboard and screen reader control. Pointer input
+              is handled on the frame instead, because on iOS a range input only
+              moves when the hidden thumb itself is grabbed. */}
           <input
             type="range"
             min="0"
             max="100"
-            value="50"
+            value={c.start ?? 50}
             step="1"
             data-compare-range
             aria-label={`${sliderLabel} (${c.title})`}
-            class="absolute inset-0 h-full w-full cursor-ew-resize appearance-none bg-transparent opacity-0"
+            aria-valuetext={valueText(c.start ?? 50)}
+            class="pointer-events-none absolute inset-0 h-full w-full appearance-none bg-transparent opacity-0"
           />
         </div>
-        <figcaption class="flex items-center justify-between gap-3 px-4 py-3 text-sm">
-          <span class="font-medium text-brand-deep">{c.title}</span>
-          <span class="text-xs text-ink/70">{dragHint}</span>
-        </figcaption>
+        <figcaption class="px-4 py-3 text-sm font-medium text-brand-deep">{c.title}</figcaption>
       </figure>
     ))
   }
 </div>
 
 <script>
-  // Delegated so it binds once and keeps working across view transitions.
+  // Listeners are delegated so they bind once and keep working across view transitions.
+  function setPos(frame: HTMLElement, pos: number) {
+    const value = Math.round(Math.min(100, Math.max(0, pos)));
+    frame.style.setProperty('--pos', `${value}%`);
+    const range = frame.querySelector<HTMLInputElement>('[data-compare-range]');
+    if (!range) return;
+    range.value = String(value);
+    const { beforeLabel, afterLabel } = frame.dataset;
+    range.setAttribute('aria-valuetext', `${beforeLabel} ${value}%, ${afterLabel} ${100 - value}%`);
+  }
+
+  function posFromPointer(frame: HTMLElement, event: PointerEvent) {
+    const rect = frame.getBoundingClientRect();
+    return ((event.clientX - rect.left) / rect.width) * 100;
+  }
+
+  const frameOf = (event: Event) =>
+    event.target instanceof Element ? event.target.closest<HTMLElement>('[data-compare]') : null;
+
   document.addEventListener('input', (event) => {
     const range = event.target;
     if (!(range instanceof HTMLInputElement) || !range.hasAttribute('data-compare-range')) return;
     const frame = range.closest<HTMLElement>('[data-compare]');
-    frame?.style.setProperty('--pos', `${range.value}%`);
+    if (frame) setPos(frame, Number(range.value));
+  });
+
+  // Mouse moves the divider on press. Touch waits: touch-action pan-y lets a
+  // vertical swipe scroll the page (the browser then cancels the pointer), so
+  // only a horizontal drag or a plain tap moves the divider.
+  document.addEventListener('pointerdown', (event) => {
+    const frame = frameOf(event);
+    if (!frame) return;
+    frame.setPointerCapture(event.pointerId);
+    if (event.pointerType === 'mouse') setPos(frame, posFromPointer(frame, event));
+  });
+  document.addEventListener('pointermove', (event) => {
+    const frame = frameOf(event);
+    if (frame?.hasPointerCapture(event.pointerId)) setPos(frame, posFromPointer(frame, event));
+  });
+  document.addEventListener('pointerup', (event) => {
+    const frame = frameOf(event);
+    if (frame?.hasPointerCapture(event.pointerId)) setPos(frame, posFromPointer(frame, event));
   });
 </script>

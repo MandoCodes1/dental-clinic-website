@@ -5,13 +5,11 @@ import PageHeader from '~/components/PageHeader.astro';
 import BeforeAfter from '~/components/BeforeAfter.astro';
 import ContactCTA from '~/components/ContactCTA.astro';
 import { content } from '~/content/site';
-import { ROUTES, type Lang } from '~/i18n';
-import before1 from '~/assets/images/gallery/1_before.png';
-import after1 from '~/assets/images/gallery/1_after.png';
-import before2 from '~/assets/images/gallery/2_before.png';
-import after2 from '~/assets/images/gallery/2_after.png';
-import before3 from '~/assets/images/gallery/3_before.jpg';
-import after3 from '~/assets/images/gallery/3_after.jpg';
+import type { Lang } from '~/i18n';
+import before1 from '~/assets/images/gallery/1_before.jpg';
+import after1 from '~/assets/images/gallery/1_after.jpg';
+import before2 from '~/assets/images/gallery/2_before.jpg';
+import after2 from '~/assets/images/gallery/2_after.jpg';
 import before4 from '~/assets/images/gallery/4_before.jpg';
 import after4 from '~/assets/images/gallery/4_after.jpg';
 import before5 from '~/assets/images/gallery/5_before.jpg';
@@ -29,15 +27,16 @@ interface Props {
 const { lang } = Astro.props;
 const t = content[lang];
 const g = t.gallery;
+// Each pair has its own shape and grid rows stretch to the taller card, so
+// cases of similar shape share a row to keep the empty space under captions small.
 const cases = [
-  { before: before1, after: after1, title: `${g.caseLabel} 1` },
-  { before: before2, after: after2, title: `${g.caseLabel} 2` },
-  { before: before3, after: after3, title: `${g.caseLabel} 3` },
-  { before: before4, after: after4, title: `${g.caseLabel} 4` },
-  { before: before5, after: after5, title: `${g.caseLabel} 5` },
-  { before: before6, after: after6, title: `${g.caseLabel} 6` },
-  { before: before7, after: after7, title: `${g.caseLabel} 7` },
-  { before: before8, after: after8, title: `${g.caseLabel} 8` },
+  { before: before1, after: after1, title: g.caseTitles[0] },
+  { before: before5, after: after5, title: g.caseTitles[3] },
+  { before: before2, after: after2, title: g.caseTitles[1] },
+  { before: before4, after: after4, title: g.caseTitles[2] },
+  { before: before6, after: after6, title: g.caseTitles[4] },
+  { before: before7, after: after7, title: g.caseTitles[5], start: 85 },
+  { before: before8, after: after8, title: g.caseTitles[6], start: 85 },
 ];
 ---
 
@@ -45,25 +44,11 @@ const cases = [
   <PageHeader title={t.nav.gallery} lead={g.lead} />
   <section class="section bg-cream">
     <div class="container-page">
-      <BeforeAfter
-        cases={cases}
-        beforeLabel={g.before}
-        afterLabel={g.after}
-        dragHint={g.dragHint}
-        sliderLabel={g.sliderLabel}
-      />
-      <p class="mx-auto mt-6 max-w-2xl text-center text-sm leading-relaxed text-ink/70">{g.framingNote}</p>
-      <div class="mt-10 rounded-2xl border border-dashed border-brand-blue/30 bg-white p-6 text-center">
-        <h2 class="font-heading text-lg text-brand-deep">{g.comingSoonTitle}</h2>
-        <p class="mx-auto mt-2 max-w-xl text-sm text-ink/70">{g.comingSoon}</p>
-        <a
-          href={ROUTES.reviews[lang]}
-          class="mt-4 inline-flex items-center gap-1 text-sm font-medium text-brand-blue hover:underline"
-        >
-          {t.featuredReviews.viewAll}
-          <Icon name="tabler:arrow-right" class="h-4 w-4" />
-        </a>
-      </div>
+      <p class="mb-6 text-balance text-center text-base font-medium text-brand-deep">
+        <Icon name="tabler:arrows-horizontal" class="mr-1 inline-block h-5 w-5 align-[-0.25em]" aria-hidden="true" />
+        {g.dragHint}
+      </p>
+      <BeforeAfter cases={cases} beforeLabel={g.before} afterLabel={g.after} sliderLabel={g.sliderLabel} />
     </div>
   </section>
   <ContactCTA lang={lang} page="gallery" />
