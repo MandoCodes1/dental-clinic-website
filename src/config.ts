@@ -61,6 +61,9 @@ const BASE_PRICES = {
   // refinements), and the price includes the refinements and the retainers.
   aligners: 3200,
   alignersBothArches: 4400,
+  // The lab charges for the 3D simulation whether or not treatment goes ahead,
+  // so the patient pays it up front and it is deducted if they start.
+  alignerSimulation: 190,
   periodontics: 70,
   compositeVeneer: 200,
 } as const;
@@ -105,7 +108,7 @@ export const GUIDES = [
     route: 'guideAlignersCost',
     icon: 'tabler:mood-smile',
     published: '2026-11-29',
-    updated: '2026-12-15',
+    updated: '2026-12-16',
   },
 ] as const satisfies readonly { id: string; route: RouteKey; icon: string; published: string; updated: string }[];
 
