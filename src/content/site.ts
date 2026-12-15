@@ -573,7 +573,7 @@ const es: SiteCopy = {
             note: 'Para poder colocar implantes en las muelas de arriba cuando falta altura de hueso. Solo si tu caso lo necesita, y con precio cerrado tras la primera valoración',
           },
         ],
-        note: 'La primera valoración es gratuita y sales con un presupuesto cerrado por escrito. El TAC 3D (CBCT) se hace en un centro radiológico cercano. Lo pagas allí, lo valoro yo personalmente y, si sigues adelante con el tratamiento, se descuenta del presupuesto. El injerto y la elevación de seno se suman solo si tu caso los necesita, y siempre dentro del presupuesto cerrado antes de empezar. Después de las revisiones incluidas, el mantenimiento del implante es una visita de higiene cada seis meses, que se cobra aparte.',
+        note: 'La primera valoración es gratuita y sales con un presupuesto cerrado por escrito. El TAC 3D (CBCT) se hace en un centro radiológico cercano. Lo pagas allí, lo valoro yo personalmente y, si sigues adelante con el tratamiento, se descuenta del presupuesto. El injerto y la elevación de seno se suman solo si tu caso los necesita, igual que el diente provisional durante la cicatrización si lo quieres, y siempre dentro del presupuesto cerrado antes de empezar. Después de las revisiones incluidas, el mantenimiento del implante es una visita de higiene cada seis meses, que se cobra aparte.',
       },
       cta: {
         title: '¿Te faltan dientes? Recupera una sonrisa completa, con dientes fijos.',
@@ -1974,7 +1974,7 @@ const en: SiteCopy = {
             note: 'So implants can be placed in the upper back teeth where bone height is lacking. Only if your case needs it, and priced for you after the first assessment',
           },
         ],
-        note: 'The first assessment is free and you leave with a fixed, written quote. The 3D scan (CBCT) is taken at a nearby radiology centre. You pay for it there, I assess it personally, and if you go ahead with treatment it is deducted from the quote. A graft or a sinus lift is added only if your case needs it, and always within the fixed quote before we start. After the included check-ups, implant maintenance is a hygiene visit every six months, charged separately.',
+        note: 'The first assessment is free and you leave with a fixed, written quote. The 3D scan (CBCT) is taken at a nearby radiology centre. You pay for it there, I assess it personally, and if you go ahead with treatment it is deducted from the quote. A graft or a sinus lift is added only if your case needs it, as is a temporary tooth during healing if you want one, and always within the fixed quote before we start. After the included check-ups, implant maintenance is a hygiene visit every six months, charged separately.',
       },
       cta: {
         title: 'Missing teeth? Get your full smile back, fixed in place.',
