@@ -47,9 +47,9 @@ export const CLINIC = {
 // The sinus lift is deliberately absent: it varies too much between cases to
 // carry a useful starting price, so its row is quoted case by case instead.
 const BASE_PRICES = {
-  implantCrown: 1200,
+  implantCrown: 1400,
   boneGraft: 450,
-  filling: 50,
+  filling: 60,
   extraction: 50,
   complexExtraction: 150,
   reconstruction: 100,
