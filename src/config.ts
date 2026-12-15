@@ -62,8 +62,9 @@ const BASE_PRICES = {
   aligners: 3200,
   alignersBothArches: 4400,
   // The lab charges for the 3D simulation whether or not treatment goes ahead,
-  // so the patient pays it up front and it is deducted if they start.
-  alignerSimulation: 190,
+  // so the patient pays it up front and it is deducted if they start. 230 covers
+  // the lab fee of 189 plus the 21% VAT, which the practice cannot reclaim.
+  alignerSimulation: 230,
   periodontics: 70,
   compositeVeneer: 200,
 } as const;
