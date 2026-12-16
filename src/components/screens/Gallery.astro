@@ -20,6 +20,8 @@ import before7 from '~/assets/images/gallery/7_before.jpg';
 import after7 from '~/assets/images/gallery/7_after.jpg';
 import before8 from '~/assets/images/gallery/8_before.jpg';
 import after8 from '~/assets/images/gallery/8_after.jpg';
+import before9 from '~/assets/images/gallery/9_before.jpg';
+import after9 from '~/assets/images/gallery/9_after.jpg';
 
 interface Props {
   lang: Lang;
@@ -27,16 +29,18 @@ interface Props {
 const { lang } = Astro.props;
 const t = content[lang];
 const g = t.gallery;
-// Each pair has its own shape and grid rows stretch to the taller card, so
-// cases of similar shape share a row to keep the empty space under captions small.
+// Strongest and least graphic results first, since phones show one card at a
+// time. Grid rows stretch to the taller card, so the two cases of each desktop
+// row are cropped to the same shape (2+1, 7+8, 5+6, 4+9) and line up exactly.
 const cases = [
-  { before: before1, after: after1, title: g.caseTitles[0] },
-  { before: before5, after: after5, title: g.caseTitles[3] },
   { before: before2, after: after2, title: g.caseTitles[1] },
-  { before: before4, after: after4, title: g.caseTitles[2] },
-  { before: before6, after: after6, title: g.caseTitles[4] },
+  { before: before1, after: after1, title: g.caseTitles[0] },
   { before: before7, after: after7, title: g.caseTitles[5], start: 85 },
   { before: before8, after: after8, title: g.caseTitles[6], start: 85 },
+  { before: before5, after: after5, title: g.caseTitles[3] },
+  { before: before6, after: after6, title: g.caseTitles[4] },
+  { before: before4, after: after4, title: g.caseTitles[2] },
+  { before: before9, after: after9, title: g.caseTitles[7], start: 85 },
 ];
 ---
 
