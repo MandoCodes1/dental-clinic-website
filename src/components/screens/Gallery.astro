@@ -30,8 +30,8 @@ const { lang } = Astro.props;
 const t = content[lang];
 const g = t.gallery;
 // Strongest and least graphic results first, since phones show one card at a
-// time. Grid rows stretch to the taller card, so neighbours of similar shape
-// share a desktop row to keep the empty space under captions small.
+// time. Grid rows stretch to the taller card, so the two cases of each desktop
+// row are cropped to the same shape (2+1, 7+8, 5+6, 4+9) and line up exactly.
 const cases = [
   { before: before2, after: after2, title: g.caseTitles[1] },
   { before: before1, after: after1, title: g.caseTitles[0] },
