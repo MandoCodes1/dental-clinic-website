@@ -1152,4 +1152,215 @@ export default [
     avatar:
       'https://lh3.googleusercontent.com/a/ACg8ocJziiAjZbvFuMqmiBfwP6fw1SF_ibzGn-h2Vfs-vilk91-05Fw=s64-c-rp-mo-br100',
   },
+  {
+    name: 'Gerson Suaznabar',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'I had a great experience with Dr. Eugenia. She is extremely professional, knowledgeable, and always provides excellent dental care. From the moment you arrive, she makes you feel comfortable and takes the time to explain everything clearly.',
+    text_es:
+      'Tuve una experiencia estupenda con la Dra. Eugenia. Es muy profesional, sabe muchísimo y siempre ofrece una atención dental excelente. Desde que llegas, hace que te sientas cómodo y se toma el tiempo de explicarlo todo con claridad.',
+    date: 'Nov 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25FMk0yWXhiRnB6UW5WUWVVZGljMEkyYjJOeE9VRRAB!2m1!1s0x0:0x48544afb3aaf06a4!3m1!1s2@1:CAIQACodChtycF9oOnE2M2YxbFpzQnVQeUdic0I2b2NxOUE%7C%7C?hl=en-US',
+    clinic: 'malaga',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjWi4w9_lBTyyDI_4jXi2T1q8fqCDOr2So3Pns502-T_ANs3yjMVKg=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Rosa RG',
+    source: 'Google',
+    rating: 5,
+    text_en: 'Delighted with Dr Vila, her personal touch and her professionalism. 100% recommended.',
+    text_es: 'Encantada con la Dra Vila, su trato personal y su profesionalidad. Recomendable al 100%',
+    date: 'Aug 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aQlZrVnZNVWRPWmpJM2JqTnBkMVJUZVhGd1QxRRAB!2m1!1s0x0:0x48544afb3aaf06a4!3m1!1s2@1:CAIQACodChtycF9oOnZBVkVvMUdOZjI3bjNpd1RTeXFwT1E%7C%7C?hl=en-US',
+    clinic: 'malaga',
+    avatar:
+      'https://lh3.googleusercontent.com/a/ACg8ocJDl9nLblDZTzxgMNe9V6l4DcsQo88AZcyEHZTlhH49IwXb2Q=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Mauro de Giorgi',
+    treatments: ['general'],
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'Excellent care. I had a tartar cleaning done very professionally, with great care and no discomfort. The surgery was spotless, and Eugenia is very kind and explained every step of the procedure to me. I was very happy with the result and would definitely come back. Highly recommended!',
+    text_es:
+      'Excelente atención. Me realizaron una limpieza de sarro de forma muy profesional, con mucho cuidado y sin molestias. El consultorio estaba impecable, Eugenia es muy amable y me explico cada paso del procedimiento. Quedé muy conforme con el resultado y sin dudas volvería a atenderme aquí. ¡Muy recomendable!',
+    date: 'Jul 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twR09WaG5OVEowZGw4NU1FUjRRVWMzZUVoUE4xRRAB!2m1!1s0x0:0x48544afb3aaf06a4!3m1!1s2@1:CAIQACodChtycF9oOkpGOVhnNTJ0dl85MER4QUc3eEhPN1E%7C%7C?hl=en-US',
+    clinic: 'malaga',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjXKUTGbMfZrH3vQWyR4k7NOqV5GUoJiX8lb6AVqLxjbXMd7nphBwQ=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Jade B',
+    treatments: ['oralSurgery'],
+    source: 'Trustpilot',
+    rating: 5,
+    text_en:
+      'I had an absolutely wonderful experience with Dr Eugenia Vila and dental nurse Ivelina Georgieva. Dr Eugenia created a welcoming and friendly environment, which put me at ease during both my consultation and eventual tooth extraction. She is a brilliant medical doctor and dentist, who made the extraction a completely painless procedure. I am very grateful to both Dr Eugenia and Ivelina for the care they showed me during the procedure and the warmth they cultivated during my appointments. I recommend them both highly.',
+    text_es:
+      'Tuve una experiencia absolutamente maravillosa con la Dra. Eugenia Vila y la enfermera dental Ivelina Georgieva. La Dra. Eugenia creó un ambiente acogedor y cercano que me tranquilizó tanto en la consulta como en la extracción posterior. Es una médica y dentista brillante, que hizo que la extracción fuera totalmente indolora. Agradezco muchísimo a la Dra. Eugenia y a Ivelina el cuidado que me dieron durante el procedimiento y la calidez de todas mis citas. Las recomiendo mucho a las dos.',
+    date: 'Nov 2026',
+    link: 'https://www.trustpilot.com/reviews/6aecf0f27608062f370adaf5',
+    clinic: 'balham',
+    avatar: 'JB, green',
+  },
+  {
+    name: 'Ana Vaz',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'I had a great service from this de Dr. Eugenia Vila, very professional and dedicated. Well done! And many thanks to you',
+    text_es:
+      'Recibí un servicio estupendo de la Dra. Eugenia Vila, muy profesional y entregada. ¡Bien hecho! Y muchas gracias.',
+    date: 'Nov 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21jNVFVNUpORkZsVXpkSU1FNWxiRFY2TlVKNGJtYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOmc5QU5JNFFlUzdIME5lbDV6NUJ4bmc%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjUHUq9hEhSvqmapd1Gc9U_G9Lx4R4fwyewARC0MrE1qbsY3Fvg=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Arabella Yapp',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'Dr Eugenia is a really great dentist. She is kind, meticulous and pays great attention to detail. Her work is very high quality.',
+    text_es:
+      'La Dra. Eugenia es una dentista fantástica. Es amable, meticulosa y muy cuidadosa con los detalles. Su trabajo es de muy alta calidad.',
+    date: 'Nov 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20wM01qazFRVTh0UjNKRlIzbEdYMGR6WDFCbmNXYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOm03Mjk1QU8tR3JFR3lGX0dzX1BncWc%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjXrWUgq4jwvw9aeqrR3Ev2lR4OXDjcWvCfgmYhFH1sGEaCiuVsI0g=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Jakub Turek',
+    treatments: ['implants'],
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'I had my dental implants done in Poland a few years ago, and unfortunately, one of the screws came loose which happens occasionally. I contacted my dentist in Poland, who kindly provided me with the names of clinics that work with this particular type of implant. Within just 1.5 hours of calling Dental Art, I was already sitting in the dentist’s chair with Dr Eugenia Vila! Everything was sorted within 30 minutes. The best part? I paid considerably less than what other clinics had quoted me. Once again, you’ve saved me hundreds of pounds! 😊 Thank you so much for your excellent service, professionalism and efficiency. See you soon! I’ll be moving my dental care over to your clinic, and I’ll be booking my regular check-up with you shortly. Highly recommended! ❤️',
+    text_es:
+      'Me pusieron implantes dentales en Polonia hace unos años y, por desgracia, se aflojó uno de los tornillos, algo que pasa de vez en cuando. Contacté con mi dentista en Polonia, que muy amablemente me dio los nombres de clínicas que trabajan con ese tipo de implante. ¡Hora y media después de llamar a Dental Art ya estaba en el sillón con la Dra. Eugenia Vila! Todo quedó resuelto en 30 minutos. ¿Lo mejor? Pagué bastante menos de lo que me habían presupuestado otras clínicas. ¡Una vez más me habéis ahorrado cientos de libras! 😊 Muchísimas gracias por vuestro excelente servicio, profesionalidad y eficacia. ¡Hasta pronto! Voy a pasar mi atención dental a vuestra clínica y reservaré pronto mi revisión. ¡Muy recomendable! ❤️',
+    date: 'Nov 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taaVJsTmFlbkZHZEVaU09XdExWVlZ3UnpCMVoxRRAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOkZiRlNaenFGdEZSOWtLVVVwRzB1Z1E%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjUSIfMt0tiz35R3KF1uHML4BvmqeP4l5Ygq7bh7MgSEOQ1XCTGT=s64-c-rp-mo-ba12-br100',
+  },
+  {
+    name: 'Priscillia Jimoh',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'I have been going here since 2022 and every appointment has been amazing especially with Dr Eugenia. I came in feeling like my teeth were beyond help, and she turned it all around. She took the time to listen, explained everything clearly, and sorted out all of my issues. She is brilliant at her job and so reassuring, and I always leave feeling looked after. I can’t recommend her enough!',
+    text_es:
+      'Vengo aquí desde 2022 y cada cita ha sido increíble, sobre todo con la Dra. Eugenia. Llegué pensando que mis dientes no tenían arreglo y ella le dio la vuelta a todo. Se tomó el tiempo de escucharme, me lo explicó todo con claridad y solucionó todos mis problemas. Es brillante en su trabajo y transmite mucha tranquilidad, y siempre salgo con la sensación de que me han cuidado bien. ¡No puedo recomendarla lo suficiente!',
+    date: 'Oct 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1Q1duUjVjSEptZGpKd09GRk1MVGhZVDB0NmQyYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOk5CWnR5cHJmdjJwOFFMLThYT0t6d2c%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjWQYM-r8Lfgc421qC60lTDgk0bYnsLoALE5veEhLSk9zDVa0ug=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Robert Fraser',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'All staff are very friendly, respectful and efficient, especially Dr.Eugenia Vila. A very impressive clinic indeed.',
+    text_es:
+      'Todo el personal es muy amable, respetuoso y eficiente, sobre todo la Dra. Eugenia Vila. Una clínica realmente impresionante.',
+    date: 'Oct 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aeU1WOUdkVVZvYVRRd01GbDJUVEZCV1dkRlptYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOnZyMV9GdUVoaTQwMFl2TTFBWWdFZmc%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjV8A6zV36L-y5MmQyFP0Ml3kWsbyAIINEDm1VZ0SQE3I3M9uhoV=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Marisol Adasme',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'Dr Eugenia,was very kind and is very Professional,she doing a so nice work with my teeth and now I smiled with confidence.',
+    text_es:
+      'La Dra. Eugenia fue muy amable y es muy profesional. Ha hecho un trabajo precioso con mis dientes y ahora sonrío con confianza.',
+    date: 'Oct 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWTmVtWkdRM0ZHV1RSMVQyOVpNa2syWTI1RUxYYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOlVNemZGQ3FGWTR1T29ZMkk2Y25ELXc%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a/ACg8ocKChNoyVtvvvXv2M5MTfx5K-5hDRi7TkiuZJWUovtKa1R_L-A=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Agnes Lumala',
+    treatments: ['implants'],
+    source: 'Google',
+    rating: 5,
+    text_en:
+      "I was very impressed with Dr Eugenia's kindness and patience during my first visit.I had a cemented in,old implant which kept falling over the years.Dr Eugenia explained an alternative procedure for a screw in implant, even without having the old model number,as it had been done aboard. The whole process was done within 1 month.I'm truly grateful for the professionalism and care l received for both Dr Eugenia and Edina.I would highly recommend them to anyone.",
+    text_es:
+      'Me impresionaron mucho la amabilidad y la paciencia de la Dra. Eugenia en mi primera visita. Tenía un implante antiguo cementado que se me caía una y otra vez con los años. La Dra. Eugenia me explicó un procedimiento alternativo con un implante atornillado, incluso sin conocer el modelo del antiguo, ya que me lo habían puesto en el extranjero. Todo el proceso se hizo en un mes. Agradezco de verdad la profesionalidad y el cuidado que recibí tanto de la Dra. Eugenia como de Edina. Se las recomendaría a cualquiera.',
+    date: 'Oct 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21NeFVtYzVNWGhrTUhaUFVYQjZha2R5TlVSTGVsRRAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOmMxUmc5MXhkMHZPUXB6akdyNURLelE%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjV1k7u4m3aDq0gVPkYkL0V_G-FcghtKMs8vlT37m84TOgUBSUEk=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Rosario Jaimes',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'I am very happy with the treatment provided by Dr Eugenia Vila.She has been very professional and kind during the whole process and I appreciate her knowledge since my case was very difficult. I truly recommend her.',
+    text_es:
+      'El tratamiento de la Dra. Eugenia Vila me ha dejado muy feliz. Ha sido muy profesional y amable durante todo el proceso, y valoro mucho sus conocimientos, porque mi caso era muy difícil. La recomiendo de verdad.',
+    date: 'Sep 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pZek5GbGhTM2xLVVRkRWNuQlJNVkJNUTE5M2VVRRAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOjYzNFlhS3lKUTdEcnBRMVBMQ193eUE%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a/ACg8ocJgH63NmZ-OF729DbkZCjr1HlqFy0iA7-iZV1SUbz_KlIWH0Q=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Olga T',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'I had an excellent experience with Dental Art Implants Clinic and Dr Eugenia Vila. The entire process was flawless from start to finish, with professional and caring service throughout. Everything was explained clearly, and the treatment was completed smoothly. The price was also very reasonable for the quality of care. I would highly recommend Dr Vila and the clinic.',
+    text_es:
+      'Tuve una experiencia excelente con Dental Art Implants Clinic y la Dra. Eugenia Vila. Todo el proceso fue impecable de principio a fin, con un trato profesional y cercano en todo momento. Me lo explicaron todo con claridad y el tratamiento se hizo sin complicaciones. El precio también fue muy razonable para la calidad de la atención. Recomiendo totalmente a la Dra. Vila y a la clínica.',
+    date: 'Sep 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsQmJWRTBTV2haT0c5eGIyTTJkRFJIY25wdFpYYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOklBbVE0SWhZOG9xb2M2dDRHcnptZXc%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a-/ALV-UjVZ05qZHXXZAozgUEdWgFmxKlQ2pHuxNmrNNYArS6iBDQppFim4gA=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'L W',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'Always a spectacular service with Dr Vila - I love the very clear explanations re costings and processes!',
+    text_es:
+      'Siempre un servicio espectacular con la Dra. Vila. ¡Me encanta lo claras que son sus explicaciones sobre los costes y los procesos!',
+    date: 'Sep 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25weWFFMWFXV0k0YTJaRVJ5MVBlR0l4VjI1TFIwRRAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOnpyaE1aWWI4a2ZERy1PeGIxV25LR0E%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a/ACg8ocJ_1WS6r86x95kLlrfy0PAmJOe1D7LTSsbP0d_T7BdYuBf-Hw=s64-c-rp-mo-br100',
+  },
+  {
+    name: 'Brigida Vasquez Nicola',
+    source: 'Google',
+    rating: 5,
+    text_en:
+      'Very professional care. I am very happy with Dr Eugenia Vila, who looked after me wonderfully and explained everything very well. Many thanks for the care and for the way she explains things. Thank you.',
+    text_es:
+      'La atención muy profesional estoy muy contenta con la Dra Eugenia Vila que me atendió de maravilla muy buena su explicación le doy muchas gracias por la atención y su manera de explicar Gracias',
+    date: 'Jul 2026',
+    link: 'https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25STlVXSlpORXBCUTFkQlNuWnlkV3BETm5adVNuYxAB!2m1!1s0x0:0x90860a666266ed85!3m1!1s2@1:CAIQACodChtycF9oOnRNUWJZNEpBQ1dBSnZydWpDNnZuSnc%7C%7C?hl=en-US',
+    clinic: 'balham',
+    avatar:
+      'https://lh3.googleusercontent.com/a/ACg8ocIKPEu_4FpcX2BHDS9Be4lQgGXQpVH4C-U9daWjVUl1h8r4Gg=s64-c-rp-mo-br100',
+  },
 ];
